@@ -316,7 +316,7 @@
     {
       "project": "Preuvia",
       "type": "produit — audit GEO (visibilité IA)",
-      "period": "Juin 2026 - en cours",
+      "period": "Juin 2026 - automne 2026 (offre arrêtée)",
       "role": "conception produit, méthode d'audit, site, prototypage du livrable",
       "stack": [
         "Next.js",
@@ -328,10 +328,10 @@
       "case_study": "/projets/preuvia",
       "markdown": "/projects/preuvia.md",
       "site": "https://preuvia.vercel.app",
-      "evidence": "Offre d'audit GEO en ligne, protocole sur quatre IA principales avec Mistral selon le contexte et structure de livrable documentés ; aucun volume client revendiqué.",
+      "evidence": "Offre d'audit arrêtée à l'automne 2026, sans client. Le site reste en ligne comme archive ; le protocole sur quatre assistants et la structure du livrable sont documentés.",
       "limits": "Ne garantit pas l'apparition dans les IA ; résultats variables selon modèle et prompt ; méthode interne non publiée.",
-      "confidentiality": "produit commercial — méthode interne non divulguée",
-      "repo_status": "privé — produit commercial"
+      "confidentiality": "méthode interne non publiée",
+      "repo_status": "privé"
     }
   ],
   "contact": {

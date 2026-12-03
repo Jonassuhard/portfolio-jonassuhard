@@ -40,7 +40,7 @@ test("les cartes de projets exposent leurs destinations publiques vérifiées", 
       href: "https://www.iscom.fr/actualites/lia-change-de-role-les-communicants-aussi"
     },
     preuvia: {
-      label: "Site live",
+      label: "Site en archive",
       href: "https://preuvia.vercel.app"
     },
     "cortex-bridge": {
@@ -517,8 +517,8 @@ test("Cool Bank / La Herse expose séparément les versions V2, V3 et V4", () =>
   );
   assert.match(llms, /Cortex Bridge/);
   assert.match(llms, /Cool Bank \/ La Herse/);
-  assert.match(llms, /V2[^\n]*LOCAL_SINGLE_DEVICE_READY/);
-  assert.match(llms, /V3[^\n]*en cours de validation technique/);
+  assert.match(llms, /V4[^\n]*installée sur des ordinateurs de l'école/);
+  assert.match(llms, /V5 est en cours/);
   assert.match(project.versions?.[1].status ?? "", /objectif, pas un statut actuel/);
   assert.doesNotMatch(project.versions?.[1].publicStatus ?? "", /prêt pour des tests humains/);
   assert.match(markdown, /## Versions[\s\S]*### V2[\s\S]*### V3/);
@@ -531,8 +531,8 @@ test("aucun projet privé ne se présente comme copie publique", () => {
   }
 });
 
-test("le profil Malt réaligné est de nouveau exposé", () => {
-  assert.equal(site.malt, "https://www.malt.fr/profile/jonassuhard?overview");
+test("le profil Malt n'est plus exposé depuis la fermeture de la micro-entreprise", () => {
+  assert.equal(site.malt, "");
 });
 
 test("les dates de publication et de modification des articles restent distinctes", () => {

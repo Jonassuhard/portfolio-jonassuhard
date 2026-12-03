@@ -5,15 +5,15 @@
 | Repère | Détail |
 | --- | --- |
 | Format | SEO + Drupal + production éditoriale |
-| Période | 2026 |
+| Période | Alternance, jusqu'en août 2026 |
 | Rôle de Jonas | SEO, fact-check, contenu, audits, CMS, process qualité |
-| Statut | Alternance / client interne |
+| Statut | Alternance terminée fin août 2026 |
 | Niveau de preuve | Preuve publique |
 | Stack | Drupal, Playwright, Semrush, SEO, LLM-assisted QA |
 
 ## À quoi ça sert
 
-Je prépare des contenus SEO, les saisis dans Drupal et utilise Semrush pour repérer les pages qui se concurrencent. Je confronte les informations aux sources ; l'équipe éditoriale garde la validation finale.
+Pendant mon alternance, j'ai préparé des contenus SEO, je les ai montés dans Drupal et j'ai utilisé Semrush pour repérer les pages qui se faisaient concurrence. Je vérifiais chaque information à sa source, et l'équipe éditoriale validait avant publication.
 
 ## Ce que Jonas a fait
 

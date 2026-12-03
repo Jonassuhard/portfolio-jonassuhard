@@ -81,7 +81,7 @@ export const projectDevlogs: Record<string, ProjectDevlog> = {
       { label: "Durée", value: "Depuis juin 2026 pour la première version. La V4 a commencé le 17 octobre 2026." },
       { label: "Moteur et outils", value: "Godot 4.6, GDScript, Blender, Python, Firebase, Vercel" },
       { label: "Plateformes", value: "Windows 64 bits, Windows 32 bits pour les vieux PC, Mac" },
-      { label: "Version", value: "0.3.1, publiée le 13 novembre 2026" }
+      { label: "Version", value: "0.3.1, publiée le 13 novembre 2026. La V5 est en cours." }
     ],
     pillarsTitle: "Les quatre piliers du jeu.",
     pillars: [
@@ -153,7 +153,7 @@ export const projectDevlogs: Record<string, ProjectDevlog> = {
         name: "Le jeu de la classe, dans Godot",
         text: [
           "J'ai quitté le navigateur pour un vrai moteur de jeu, Godot. Le jeu s'installe sur l'ordinateur, se met à jour tout seul et se joue seul ou avec la classe.",
-          "C'est la version en cours. Huit versions sont sorties entre le 5 et le 13 novembre 2026."
+          "C'est la version installée à l'école. Huit versions sont sorties entre le 5 et le 13 novembre 2026."
         ],
         kept: "Tout ce qui précède, dans un moteur fait pour ça. La suite de la page la raconte étape par étape.",
         media: [
@@ -345,6 +345,7 @@ export const projectDevlogs: Record<string, ProjectDevlog> = {
     ],
     nextTitle: "La suite du chantier.",
     next: [
+      "Finir la V5, commencée fin novembre 2026. L'île et le château sont refaits, 21 habitants du bourg ont une maison, un travail et des horaires. La cible est un PC d'école de 2016, en 1280 × 720.",
       "Rendre le jeu fluide dehors sur les ordinateurs de l'école et raccourcir le premier chargement.",
       "Publier les châteaux, puis brancher tous les sons.",
       "Rejouer le banc de la classe en ligne au complet, puis une séance de deux heures.",

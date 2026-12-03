@@ -93,7 +93,7 @@ export default function AboutPage() {
           </div>
           <div className="matrix-item">
             <strong>Projets web, SEO et IA appliquée</strong>
-            <p>Des projets depuis 2021, une entreprise individuelle enregistrée en 2026, à Paris ou en hybride</p>
+            <p>Des projets depuis 2021, à Paris ou en hybride</p>
             <p className="cert">Sites web (Next.js, WordPress), SEO local, assistants IA cadrés. Exemple livré en production : Les Petites Griffes.</p>
             <Link className="lk experience-proof" href="/projets/les-petites-griffes">Voir le projet Les Petites Griffes</Link>
           </div>

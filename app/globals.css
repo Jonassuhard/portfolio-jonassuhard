@@ -1099,3 +1099,8 @@ html { scrollbar-gutter:stable; }
   .devlog-version-head h3, .devlog-step-head h3 { font-size:23px; }
   .devlog-numbers dt { font-size:34px; }
 }
+
+/* Accueil : une ligne datée sous l'accroche et un portrait près du contact. */
+.hero-now { margin:14px 0 0; font-family:var(--ft-type); font-size:13px; line-height:1.6; color:var(--color-muted); max-width:56ch; }
+.closing-portrait { display:block; width:96px; height:96px; object-fit:cover; border:1px solid var(--color-line); margin:0 0 16px; }
+.home-page .prose { max-width:72ch; }

@@ -42,6 +42,9 @@ export type Project = {
   architectureLead?: string;
   fullColorMedia?: boolean;
   cardStatus?: string;
+  // Où en est le projet, en une ou deux phrases écrites à la main. Remplace la
+  // liste des limites sur la page ; la liste reste dans le détail technique.
+  stateNote?: string;
   story?: ProjectStory;
   need?: ProjectNarrativeBlock;
   intention?: ProjectNarrativeBlock;
@@ -116,7 +119,8 @@ export const site = {
   github: "https://github.com/Jonassuhard",
   portfolioRepo: "https://github.com/Jonassuhard/portfolio-jonassuhard",
   linkedin: "https://www.linkedin.com/in/jonas-suhard-b73923245/",
-  malt: "https://www.malt.fr/profile/jonassuhard?overview",
+  // Micro-entreprise fermée fin 2026 : plus de profil Malt affiché.
+  malt: "",
   location: "Paris, France",
   availability: "immédiatement",
   availabilityDate: "2026-10-01",
@@ -201,11 +205,12 @@ export const pageMeta = (opts: {
 export const projects: Project[] = [
   {
     slug: "job-radar",
+    stateNote: "Je m'en sers pour ma propre recherche. La version en ligne est privée, et l'édition Community est sur GitHub depuis fin août 2026, en beta, avec ses tests. LinkedIn, Indeed et Welcome to the Jungle ne sont pas lus automatiquement, j'importe leurs offres à la main. Je n'ai pas encore assez de recul pour dire si l'outil me fait gagner du temps.",
     roleSummary: "J'ai conçu le parcours, développé l'application avec l'aide de l'IA et vérifié ses principaux usages. Le classement repose sur des règles explicites, pas sur l'avis d'un modèle.",
     title: "Job Radar - trier les offres et suivre mes candidatures",
     shortTitle: "Job Radar",
     type: "Radar d'offres déployé + édition open source",
-    period: "Juillet à septembre 2026",
+    period: "Depuis juillet 2026",
     role: "Conception produit, architecture, développement full-stack, déploiement cloud, sécurité et QA",
     status: "Version personnelle déployée, édition Community v0.1.0-beta.1 publique",
     evidenceLevel: "public",
@@ -413,6 +418,7 @@ export const projects: Project[] = [
   },
   {
     slug: "les-petites-griffes",
+    stateNote: "Le site est en ligne et ma sœur le met à jour seule. Le 1er août 2026, j'ai contrôlé les 18 pages publiques sur mobile et sur grand écran. Je ne sais pas combien de demandes le site lui apporte, rien ne le mesure pour l'instant.",
     roleSummary: "J'ai conçu le site, développé l'espace de gestion et mis en place le référencement et l'assistant IA.",
     title: "Les Petites Griffes - site live, CMS et assistant IA",
     shortTitle: "Les Petites Griffes",
@@ -512,6 +518,7 @@ export const projects: Project[] = [
   },
   {
     slug: "educool-v2",
+    stateNote: "L'application existe et son accès est réservé à l'enseignante. Les dernières améliorations tournent sur ma machine et ne sont pas toutes en ligne. Je n'avance aucun gain de temps tant que personne ne l'a mesuré.",
     title: "Educool V2 - suivre les acquis de la classe",
     shortTitle: "Educool V2",
     type: "Application pour l'enseignante",
@@ -570,13 +577,14 @@ export const projects: Project[] = [
   },
   {
     slug: "educool-la-herse",
+    stateNote: "La V4 (version 0.3.1 du 13 novembre 2026) est installée sur des ordinateurs de l'école. Elle rame encore dehors sur les plus vieux postes. Je travaille depuis fin novembre sur la V5, qui refait l'île et le château et vise un PC d'école avec une carte graphique de 2016. Les mesures viennent d'élèves simulés. Aucune séance en classe n'a encore été mesurée.",
     roleSummary: "J'ai conçu le jeu, dirigé les agents IA qui l'écrivent, testé chaque version et relié le jeu à l'outil de l'enseignante.",
     title: "Cool Bank - donner vie à une banque de classe",
     shortTitle: "Cool Bank / La Herse",
     type: "Jeu scolaire 3D multijoueur (Godot) + outil enseignant",
-    period: "Depuis juin 2026, en cours",
+    period: "Depuis juin 2026",
     role: "Conception du jeu, direction, pilotage d'agents IA, tests, mises en ligne",
-    status: "V4 dans Godot, version 0.3.1 du 13 novembre 2026, installée sur des ordinateurs de l'école",
+    status: "V4 dans Godot (version 0.3.1 du 13 novembre 2026) installée sur des ordinateurs de l'école ; V5 en cours depuis fin novembre",
     evidenceLevel: "private",
     tier: 1,
     image: "/assets/cards/educool-la-herse-duotone-20261113-art.webp",
@@ -587,7 +595,7 @@ export const projects: Project[] = [
       height: 900
     },
     fullColorMedia: true,
-    cardStatus: "V4 dans Godot, version 0.3.1, élèves inventés dans toutes les images",
+    cardStatus: "V4 installée à l'école, V5 en cours",
     repoStatus: "Dépôts privés, données scolaires exclues des preuves",
     liveLabel: "Jeu réservé à la classe, accès par code",
     evidenceNote:
@@ -825,6 +833,7 @@ export const projects: Project[] = [
   },
   {
     slug: "capselys",
+    stateNote: "La refonte est restée sur la copie de travail. Elle n'a pas été mise en production, et le lien plus bas mène au site actuel de Capsélys, que je n'ai pas modifié.",
     roleSummary: "J'ai revu le parcours d'adhésion, les contenus et le prototype d'assistant, puis présenté les choix à la cliente.",
     title: "Capsélys - refonte conversion et expérimentation IA",
     shortTitle: "Capsélys",
@@ -952,19 +961,21 @@ export const projects: Project[] = [
   },
   {
     slug: "iscom",
+    stateNote: "L'alternance est terminée depuis fin août 2026. Les articles sont en ligne sur iscom.fr. Le trafic se mesure chez l'employeur et je n'ai pas le droit de le publier, mais je peux montrer le reste en entretien.",
     roleSummary: "J'ai préparé les contenus SEO, leur publication dans Drupal et l'automatisation d'une partie des vérifications.",
     cardLine: "Préparer et publier des contenus SEO dans Drupal, avec des vérifications automatisées et la validation de l'équipe.",
     title: "ISCOM - SEO, Drupal et production éditoriale",
     shortTitle: "ISCOM",
     type: "SEO + Drupal + production éditoriale",
-    period: "2026",
+    period: "Alternance, jusqu'en août 2026",
     role: "SEO, fact-check, contenu, audits, CMS, process qualité",
-    status: "Alternance / client interne",
+    status: "Alternance terminée fin août 2026",
+    cardStatus: "Alternance terminée",
     evidenceLevel: "public",
     tier: 1,
     image: "/assets/cards/iscom-duotone-20261113-art.webp",
     fullColorMedia: true,
-    repoStatus: "CMS employeur, non publiable",
+    repoStatus: "CMS de l'employeur, non publiable",
     liveLabel: "Actu publiée (lien)",
     evidenceNote:
       "Captures fraîches d'un article public. Elles prouvent sa publication et sa mise en page, pas l'exactitude de chacune de ses affirmations ni un gain de trafic.",
@@ -985,7 +996,7 @@ export const projects: Project[] = [
     proofLine:
       "Des contenus publiés dans Drupal et un travail d'audit SEO mené dans le processus éditorial de l'employeur.",
     summary:
-      "Je prépare des contenus SEO, les saisis dans Drupal et utilise Semrush pour repérer les pages qui se concurrencent. Je confronte les informations aux sources ; l'équipe éditoriale garde la validation finale.",
+      "Pendant mon alternance, j'ai préparé des contenus SEO, je les ai montés dans Drupal et j'ai utilisé Semrush pour repérer les pages qui se faisaient concurrence. Je vérifiais chaque information à sa source, et l'équipe éditoriale validait avant publication.",
     stack: ["Drupal", "Playwright", "Semrush", "SEO", "LLM-assisted QA"],
     recruiterProof: [
       "Livrer dans le process de publication d'un employeur sans court-circuiter la validation éditoriale.",
@@ -1058,24 +1069,26 @@ export const projects: Project[] = [
   },
   {
     slug: "preuvia",
+    stateNote: "Offre arrêtée à l'automne 2026, sans client. Le site reste en ligne comme archive. Les notes d'un audit valaient pour le jour du test, puisque les réponses des assistants changent d'une semaine à l'autre.",
     heroImage: { src: "/assets/proof/preuvia/live-20260923.webp", caption: "Accueil public contrôlé le 23 septembre 2026. L'exemple de benchmark est fictif, pas un résultat client.", width: 1397, height: 848 },
     roleSummary: "J'ai conçu l'offre, la méthode d'audit, le site et un exemple de livrable.",
     title: "Preuvia - audit de visibilité dans les réponses des IA",
     shortTitle: "Preuvia",
     type: "Produit, audit GEO (visibilité IA)",
-    period: "Depuis juin 2026, en cours",
+    period: "De juin à l'automne 2026",
     role: "Conception produit, méthode d'audit, site, prototypage du livrable",
-    status: "Offre en ligne, en phase de lancement",
+    status: "Offre arrêtée à l'automne 2026, site gardé en archive",
+    cardStatus: "Offre arrêtée, site en archive",
     evidenceLevel: "public",
     tier: 1,
     image: "/assets/cards/preuvia-duotone-20261113-art.webp",
     fullColorMedia: true,
-    repoStatus: "Privé, produit commercial",
-    liveLabel: "Site en ligne (preuvia.vercel.app)",
+    repoStatus: "Privé",
+    liveLabel: "Site en archive (preuvia.vercel.app)",
     evidenceNote:
-      "Site et détail public de l'offre accessibles en ligne. Les éventuelles missions clients restent hors du périmètre des preuves publiques.",
+      "Le site et le détail de l'offre sont encore en ligne. L'offre est arrêtée depuis l'automne 2026 et n'a pas eu de client.",
     metaDescription:
-      "Audit GEO productisé : savoir si une marque apparaît dans les réponses des IA, qui ressort à sa place, quoi publier, puis quoi re-tester au prochain audit.",
+      "Preuvia, une offre d'audit arrêtée en 2026 : vérifier si une marque apparaît dans les réponses des assistants IA, et qui ressort à sa place.",
     architecture: [
       "Site et tunnel de prise de contact en Next.js, déployés et suivis en production.",
       "Protocole d'audit reproductible : un jeu de requêtes testé sur quatre IA principales (ChatGPT, Claude, Perplexity et Gemini), avec Mistral selon le contexte.",
@@ -1084,17 +1097,15 @@ export const projects: Project[] = [
       "Livrable PDF structuré : score de visibilité, écarts, contenus et balisage à publier, puis éléments à re-tester au prochain audit."
     ],
     v2: [
-      "Industrialiser la collecte multi-modèles.",
-      "Suivi mensuel des écarts de citation pour les clients sous abonnement."
+      "Aucune suite prévue. La méthode sert encore pour ce portfolio."
     ],
     notMeasured: [
-      "Revenus récurrents : trop tôt, offre en phase de lancement.",
-      "Effet réel sur les citations IA des clients : mesuré au cas par cas, pas de moyenne publiable."
+      "Effet d'un audit sur les citations d'une marque : jamais mesuré, l'offre n'a pas eu de client."
     ],
     proofLine:
       "Un audit sur quatre IA principales, avec Mistral selon le contexte, qui montre si elles citent une marque, qui apparaît à sa place et quoi publier avant le prochain contrôle.",
     summary:
-      "Aider une marque à savoir si elle apparaît dans les réponses des assistants IA, qui ressort à sa place, quoi publier, puis quoi re-tester au prochain audit.",
+      "Une offre d'audit que j'ai conçue puis arrêtée. Elle vérifiait si une marque apparaît dans les réponses des assistants IA, qui ressort à sa place et quoi publier pour y remédier.",
     stack: ["Next.js", "GEO / AEO", "LLM multi-modèles", "Schema JSON-LD", "PDF"],
     recruiterProof: [
       "Produit pensé de bout en bout : positionnement, offre, site, livraison.",
@@ -1129,7 +1140,7 @@ export const projects: Project[] = [
       }
     ],
     delivered: [
-      "Site en ligne avec tunnel de prise de contact.",
+      "Site en ligne avec formulaire de prise de contact.",
       "Protocole d'audit multi-modèles reproductible.",
       "Questions test séparant requêtes génériques et requêtes marque.",
       "Livrable PDF avec le score, les sources citées, les écarts et un plan d'action à vérifier lors du prochain audit.",
@@ -1167,12 +1178,13 @@ export const projects: Project[] = [
       }
     ],
     links: [
-      { label: "Site live", href: "https://preuvia.vercel.app", external: true },
+      { label: "Site en archive", href: "https://preuvia.vercel.app", external: true },
       { label: "Version Markdown", href: "/projects/preuvia.md" }
     ]
   },
   {
     slug: "cortex-bridge",
+    stateNote: "Le code est public sous licence MIT. La version v0.6.5-preview.1 n'est pas finie. Elle tourne sur Mac avec Chrome, l'extension s'installe à la main, et une mise à jour de l'interface de ChatGPT peut la casser du jour au lendemain.",
     roleSummary: "J'ai conçu le fonctionnement et développé l'extension Chrome, la console et l'exécuteur local.",
     title: "Cortex Bridge - ChatGPT comme cerveau d'un agent de code local",
     shortTitle: "Cortex Bridge",
@@ -1315,6 +1327,7 @@ export const projects: Project[] = [
     videoWidth: 360,
     videoHeight: 640,
     slug: "battle-engine",
+    stateNote: "C'est mon laboratoire personnel. Des épisodes sortent sur YouTube et je ne cite aucun chiffre d'audience. Le montage du roster et le teaser montrés ici datent du printemps 2026.",
     roleSummary: "J'ai automatisé le rendu, le montage et la publication des vidéos.",
     cardLine: "Produire des vidéos de combats de bout en bout, du rendu du jeu à la publication sur YouTube.",
     title: "Battle Engine - pipeline vidéo automatisé",
@@ -1429,6 +1442,7 @@ export const projects: Project[] = [
   {
     evidenceNote: "Nouvelles captures locales de la landing d'équipe archivée. Elles situent le concept ; elles ne prouvent ni une application distribuée ni des résultats d'acquisition. Le design et le développement sont ceux de l'équipe.",
     slug: "hoopsphere",
+    stateNote: "Projet de MBA terminé, gardé ici comme archive. L'application n'a pas été distribuée.",
     roleSummary: "J'étais chargé du marketing, de l'étude de marché et des projections financières.",
     cardLine: "Un projet d'équipe autour des statistiques de basket. Ma part : le marketing et les projections financières, pas le code.",
     title: "HoopSphere - prototype produit MBA",
@@ -1507,6 +1521,7 @@ export const projects: Project[] = [
   },
   {
     slug: "rag-starter-kit",
+    stateNote: "Prototype de 2026 qui ne tourne plus, faute de code source. Je n'avance aucune performance.",
     roleSummary: "J'ai construit un prototype de recherche dans les documents, avec une séparation par client.",
     cardLine: "Interroger des documents sans mélanger ceux de plusieurs clients. Prototype historique, non exécutable aujourd'hui.",
     title: "RAG Starter Kit - rechercher dans des documents avec leurs sources",
@@ -1573,6 +1588,7 @@ export const projects: Project[] = [
   },
   {
     slug: "board-ia-pme",
+    stateNote: "Prototype arrêté. Il n'a jamais été essayé sur le cas réel d'une entreprise.",
     roleSummary: "J'ai conçu le principe de comparaison et un premier socle Python.",
     cardLine: "Comparer cinq analyses IA pour repérer leurs désaccords. Prototype historique dont la source reste à restaurer.",
     title: "Board IA PME - comité consultatif multi-agents",
@@ -1639,6 +1655,7 @@ export const projects: Project[] = [
   {
     evidenceNote: "Trois captures de la démo publique du 8 septembre 2026, dans une session anonyme Joueur Preview. Les scores proviennent des propositions réellement jouées pour la capture.",
     slug: "edusemantix",
+    stateNote: "La démo est en ligne et jouable. Le code est privé. Personne ne l'a utilisée en classe à ma connaissance.",
     heroImage: { src: "/assets/proof/edusemantix/live-20260923.webp", caption: "Partie publique du 23 septembre 2026 : le mot « livre » reçoit un score de proximité. Session de contrôle, pas une mesure d'audience.", width: 1422, height: 863 },
     roleSummary: "J'ai conçu et développé le jeu et sa progression en temps réel.",
     title: "Edusemantix - jeu de devinette sémantique multijoueur",
@@ -1721,6 +1738,7 @@ export const projects: Project[] = [
   },
   {
     slug: "pokemon-gen4-toolkit",
+    stateNote: "Outils privés, limités à la quatrième génération. Ils marchent sur ma copie du jeu.",
     roleSummary: "J'ai développé des outils Python pour lire et modifier des données de jeu.",
     title: "Pokémon Gen-4 Toolkit - outils d'exploration de données de jeu",
     shortTitle: "Pokémon Gen-4 Toolkit",
@@ -1773,6 +1791,7 @@ export const projects: Project[] = [
   },
   {
     slug: "claude-code-soul",
+    stateNote: "Le dépôt est public sur GitHub. Certaines briques tierces n'y sont pas et doivent être installées à part.",
     roleSummary: "J'ai écrit les règles de comportement, organisé la configuration et préparé le dépôt public.",
     cardLine: "Un pack public pour définir le ton, les règles et les outils de Claude Code, sans y inclure de données privées.",
     title: "claude-code-soul - pack de configuration Claude Code",

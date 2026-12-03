@@ -64,7 +64,7 @@ test("le positionnement Growth Engineer reste cohérent sur les surfaces humaine
 
   assert.equal(profile.title, "Growth Engineer junior");
   assert.deepEqual(profile.role_aliases, expectedAliases);
-  assert.match(llms, /^> Growth Engineer junior, basé à Paris\./m);
+  assert.match(llms, /^> Growth Engineer junior\./m);
   assert.match(profileMarkdown, /^Growth Engineer junior — IA appliquée & automatisation\./m);
   assert.match(cv, /^\*\*Growth Engineer junior · IA appliquée & automatisation\*\*$/m);
   assert.match(growthKnowledge, /^Dernière vérification : 2026-08-23\.$/m);

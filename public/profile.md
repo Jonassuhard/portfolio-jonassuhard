@@ -61,8 +61,8 @@ Paris, France. CDI à Paris ou hybride, disponible immédiatement.
 - Les Petites Griffes : L'audit live du 2026-08-01 couvre 18 pages publiques contrôlées à 390 px et 1440 px, 36 captures pleine page, 30 images uniques chargées sur le live et cinq scores de performance Lighthouse mobile : Accueil 91, Galerie 87, Compose 97, Méthode 97, Le studio 66. Projet familial non facturé ; aucune vente à un client externe n'est prouvée ; mesures datées du 2026-08-01, non continues. Audit complet privé, montrable en entretien ; il n'est pas publié comme preuve publique autonome.
 - Cool Bank / La Herse : banque de classe transformée en monde 3D avec trois rôles. V2 : boucle locale déjà jouable sur un appareil. V3 : reconstruction web encore en validation technique. V4 : le jeu actuel dans Godot, serveur de classe jusqu'à 30 élèves, multijoueur testé au banc (18 scénarios sur 21), site privé de la classe. Sources V4 relues le 5 novembre 2026 ; aucune validation globale ou utilisation en classe revendiquée. Aucune donnée de mineur publiée.
 - Capsélys: refonte conversion, expérimentation IA, workshop client.
-- ISCOM: SEO, Drupal, production éditoriale, audits.
-- Preuvia : audit de visibilité sur quatre IA principales, avec Mistral selon le contexte, et plan d'action à vérifier lors du prochain audit.
+- ISCOM : alternance terminée fin août 2026. SEO, Drupal, production éditoriale, audits.
+- Preuvia : offre d'audit de visibilité dans les assistants IA, arrêtée à l'automne 2026. Site gardé en archive.
 
 ## Formation
 

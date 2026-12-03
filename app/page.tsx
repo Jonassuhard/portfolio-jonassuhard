@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { featuredProjects, site, pageAlternates } from "@/lib/projects";
 import AnimatedTitle from "./animated-title";
@@ -22,6 +23,10 @@ export default function HomePage() {
               moi-même les sites, les automatisations et les outils IA que je
               recommande.
             </p>
+            <p className="hero-now">
+              Décembre 2026. Je cherche un CDI, et je termine la V5 de Cool
+              Bank, un jeu en 3D pour une classe de CM1-CM2.
+            </p>
           </div>
           <div className="button-row">
             <a className="button primary" href={site.cvClassic}>Voir mon CV (PDF)</a>
@@ -34,8 +39,7 @@ export default function HomePage() {
       <section className="section" id="preuves">
         <div className="section-head">
           <div>
-            <p className="section-kicker">Trois projets</p>
-            <h2>Ce que je construis.</h2>
+            <h2>Trois projets pour commencer</h2>
           </div>
         </div>
         <div className="proof-grid">
@@ -71,26 +75,21 @@ export default function HomePage() {
       </section>
 
       <section className="section">
-        <div className="section-head">
-          <div>
-            <p className="section-kicker">En équipe</p>
-            <h2>Du besoin à une première version.</h2>
-          </div>
-          <p>Je peux concevoir, développer et vérifier un outil, puis expliquer comment le reprendre.</p>
-        </div>
-        <div className="matrix matrix-3">
-          <div className="matrix-item">
-            <h3>Sites et interfaces</h3>
-            <p>Un site clair, des pages utiles et un espace pour modifier les contenus sans toucher au code.</p>
-          </div>
-          <div className="matrix-item">
-            <h3>Outils IA et automatisations</h3>
-            <p>Trier des informations, préparer un travail répétitif et garder une validation humaine sur les actions importantes.</p>
-          </div>
-          <div className="matrix-item">
-            <h3>SEO et contenus</h3>
-            <p>Organiser les pages, corriger les problèmes de référencement et vérifier ce qui est publié.</p>
-          </div>
+        <h2>Ce que je sais faire dans une équipe</h2>
+        <div className="prose">
+          <p>
+            Je pars d'un besoin, je construis une première version et je vérifie
+            qu'elle marche avant de la passer à quelqu'un. Ça donne surtout des
+            sites que leur propriétaire met à jour sans moi, comme celui de ma
+            sœur.
+          </p>
+          <p>
+            Je fais aussi des outils qui trient ou préparent un travail
+            répétitif, en laissant la décision à un humain quand elle compte.
+            Job Radar classe mes offres d'emploi, et c'est moi qui envoie. Côté
+            SEO, j'ai fait deux alternances, dont la dernière sur le site Drupal
+            d'une école.
+          </p>
         </div>
         <p className="section-links">
           <Link className="lk" href="/competences">Mes compétences</Link>
@@ -99,7 +98,17 @@ export default function HomePage() {
       </section>
 
       <section className="section closing-section">
-        <div>
+        <div className="closing-who">
+          <Image
+            className="closing-portrait"
+            src="/brand/jonas-avatar.jpg"
+            alt="Portrait de Jonas Suhard"
+            width={640}
+            height={640}
+            sizes="96px"
+            quality={70}
+            loading="lazy"
+          />
           <h2>Je cherche une équipe où progresser.</h2>
           <p>{site.careerGoalShort} Construire au contact des utilisateurs, tester avec eux et améliorer ce qui leur sert vraiment.</p>
         </div>

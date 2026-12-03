@@ -134,11 +134,6 @@ export default async function ProjectDetailPage({ params }: PageProps) {
             ) : null}
             <a className="lk" href={`/projects/${project.slug}.md`}>Version Markdown</a>
           </div>
-          {project.mapHref ? (
-            <p className="project-state">
-              La carte est statique et se consulte sans validation humaine. Le radar et le scoring tournent automatiquement ; la validation reste obligatoire avant l&apos;envoi d&apos;une candidature.
-            </p>
-          ) : null}
         </div>
         <div className="project-hero-media">
           {project.video ? (
@@ -161,18 +156,16 @@ export default async function ProjectDetailPage({ params }: PageProps) {
 
       {voice ? (
         <section className="section project-voice" id="recit">
-          <p className="section-kicker">Le projet, raconté</p>
-          <h2>Pourquoi je l'ai fait, et comment.</h2>
+          <h2>L'histoire du projet</h2>
           <div className="project-voice-text">
             {voice.narrative.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           </div>
         </section>
       ) : null}
 
-      {voice ? (
+      {voice?.flow?.length ? (
         <section className="section project-flow" id="schema">
-          <p className="section-kicker">Schéma</p>
-          <h2>{voice.flowTitle}.</h2>
+          <h2>{voice.flowTitle}</h2>
           <ol className="flow-chart">
             {voice.flow.map((step, index) => (
               <li key={step.label}>
@@ -209,7 +202,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
 
       {!project.story && gallery?.length ? (
         <section className="section" id="galerie">
-          <h2>Le projet en images.</h2>
+          <h2>En images</h2>
           <div className="proof-gallery proof-gallery-readable">
             {gallery.map((shot) => (
               <figure key={shot.src}>
@@ -229,18 +222,6 @@ export default async function ProjectDetailPage({ params }: PageProps) {
         </section>
       ) : null}
 
-      <section className="section project-outcomes">
-        <div>
-          <p className="section-kicker">Mon travail</p>
-          <h2>Ce que j'ai réalisé.</h2>
-          <ul>{project.delivered.slice(0, 3).map((item) => <li key={item}>{item}</li>)}</ul>
-        </div>
-        <div>
-          <h3>Ce que ce projet montre</h3>
-          <ul>{project.recruiterProof.map((item) => <li key={item}>{item}</li>)}</ul>
-        </div>
-      </section>
-
       {!project.story && project.versions?.length ? (
         <section className="section">
           <h2>{project.versionsTitle ?? "Deux versions, deux périmètres."}</h2>
@@ -258,8 +239,14 @@ export default async function ProjectDetailPage({ params }: PageProps) {
 
       <section className="section project-limits">
         <h2>Où en est le projet ?</h2>
-        <p>{project.status}</p>
-        <ul>{project.limits.map((item) => <li key={item}>{item}</li>)}</ul>
+        {project.stateNote ? (
+          <p>{project.stateNote}</p>
+        ) : (
+          <>
+            <p>{project.status}</p>
+            <ul>{project.limits.map((item) => <li key={item}>{item}</li>)}</ul>
+          </>
+        )}
         {project.notMeasured?.length ? (
           <details className="reading-details">
             <summary>Ce qui n'est pas encore mesuré</summary>
@@ -269,9 +256,9 @@ export default async function ProjectDetailPage({ params }: PageProps) {
       </section>
 
       <section className="section project-technical">
-        <h2>Choix, résultats et preuves.</h2>
+        <h2>Le détail technique</h2>
         <details className="technical-details">
-          <summary>Ouvrir le dossier technique</summary>
+          <summary>Décisions, résultats, limites et liens</summary>
           <div className="technical-content">
             <div>
               <span className={`evidence-badge evidence-${project.evidenceLevel}`}>
@@ -318,10 +305,18 @@ export default async function ProjectDetailPage({ params }: PageProps) {
               </div>
             </section>
 
-            {project.delivered.length > 3 ? (
+            <section>
+              <h3>Ce que j'ai livré</h3>
+              <ul>{project.delivered.map((item) => <li key={item}>{item}</li>)}</ul>
+            </section>
+            <section>
+              <h3>Ce que ce projet montre</h3>
+              <ul>{project.recruiterProof.map((item) => <li key={item}>{item}</li>)}</ul>
+            </section>
+            {project.stateNote ? (
               <section>
-                <h3>Autres éléments livrés</h3>
-                <ul>{project.delivered.slice(3).map((item) => <li key={item}>{item}</li>)}</ul>
+                <h3>Les limites, en détail</h3>
+                <ul>{project.limits.map((item) => <li key={item}>{item}</li>)}</ul>
               </section>
             ) : null}
             <section>

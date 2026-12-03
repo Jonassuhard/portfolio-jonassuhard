@@ -5,19 +5,19 @@
 | Repère | Détail |
 | --- | --- |
 | Format | Produit, audit GEO (visibilité IA) |
-| Période | Depuis juin 2026, en cours |
+| Période | De juin à l'automne 2026 |
 | Rôle de Jonas | Conception produit, méthode d'audit, site, prototypage du livrable |
-| Statut | Offre en ligne, en phase de lancement |
+| Statut | Offre arrêtée à l'automne 2026, site gardé en archive |
 | Niveau de preuve | Preuve publique |
 | Stack | Next.js, GEO / AEO, LLM multi-modèles, Schema JSON-LD, PDF |
 
 ## À quoi ça sert
 
-Aider une marque à savoir si elle apparaît dans les réponses des assistants IA, qui ressort à sa place, quoi publier, puis quoi re-tester au prochain audit.
+Une offre d'audit que j'ai conçue puis arrêtée. Elle vérifiait si une marque apparaît dans les réponses des assistants IA, qui ressort à sa place et quoi publier pour y remédier.
 
 ## Ce que Jonas a fait
 
-- Site en ligne avec tunnel de prise de contact.
+- Site en ligne avec formulaire de prise de contact.
 - Protocole d'audit multi-modèles reproductible.
 - Questions test séparant requêtes génériques et requêtes marque.
 - Livrable PDF avec le score, les sources citées, les écarts et un plan d'action à vérifier lors du prochain audit.
@@ -31,7 +31,7 @@ Un audit sur quatre IA principales, avec Mistral selon le contexte, qui montre s
 - Méthode d'audit rejouable de la visibilité d'une marque dans les réponses des assistants IA.
 - Protocole, grille de lecture et livrable conçus pour être rejoués et comparés dans le temps.
 
-Site et détail public de l'offre accessibles en ligne. Les éventuelles missions clients restent hors du périmètre des preuves publiques.
+Le site et le détail de l'offre sont encore en ligne. L'offre est arrêtée depuis l'automne 2026 et n'a pas eu de client.
 
 ## Visuels
 
@@ -50,10 +50,9 @@ Site et détail public de l'offre accessibles en ligne. Les éventuelles mission
 - Ne force pas les modèles à citer une marque.
 - Les scores sont datés : ils dépendent du modèle, du prompt et du moment du test.
 - Ne remplace pas le SEO classique ; il ajoute une couche de visibilité dans les moteurs de réponse.
-- Revenus récurrents : trop tôt, offre en phase de lancement.
-- Effet réel sur les citations IA des clients : mesuré au cas par cas, pas de moyenne publiable.
+- Effet d'un audit sur les citations d'une marque : jamais mesuré, l'offre n'a pas eu de client.
 
 ## Liens
 
 - [Étude de cas](/projets/preuvia)
-- [Site live](https://preuvia.vercel.app)
+- [Site en archive](https://preuvia.vercel.app)

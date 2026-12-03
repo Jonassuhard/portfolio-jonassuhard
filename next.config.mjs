@@ -23,6 +23,17 @@ const nextConfig = {
   // une CSP script-src/style-src stricte : le site inline le CSS (experimental.inlineCss)
   // et des scripts (JSON-LD + hydratation Next), une CSP trop dure casserait le rendu.
   // On garde les directives sûres qui n'affectent pas le chargement des ressources.
+  // Un seul hôte public : www renvoie vers le domaine nu.
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.jonassuhard.com" }],
+        destination: "https://jonassuhard.com/:path*",
+        permanent: true
+      }
+    ];
+  },
   async headers() {
     // WebKit upgrades loopback assets too; the HTTP dev server has no TLS.
     const production = process.env.NODE_ENV === "production";
@@ -38,6 +49,7 @@ const nextConfig = {
         key: "Permissions-Policy",
         value: "camera=(), microphone=(), geolocation=(), browsing-topics=()"
       },
+      { key: "Cross-Origin-Opener-Policy", value: "same-origin" },
       {
         key: "Content-Security-Policy",
         value:
