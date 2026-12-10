@@ -148,6 +148,7 @@ Statut interne : Version actuelle ; aucun verdict global de jeu terminé ni pilo
 ## Liens
 
 - [Étude de cas](/projets/educool-la-herse)
+- [Télécharger le jeu (code de la classe)](https://cool-bank-v4.vercel.app)
 
 ## Fiche du jeu
 

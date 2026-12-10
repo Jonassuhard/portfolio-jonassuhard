@@ -828,6 +828,7 @@ export const projects: Project[] = [
       "Les volumes de tests prouvent le comportement technique, pas l'utilité pédagogique ni l'adoption."
     ],
     links: [
+      { label: "Télécharger le jeu (code de la classe)", href: "https://cool-bank-v4.vercel.app", external: true },
       { label: "Version Markdown", href: "/projects/educool-la-herse.md" }
     ]
   },
