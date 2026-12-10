@@ -149,6 +149,7 @@ Statut interne : Version actuelle ; aucun verdict global de jeu terminé ni pilo
 
 - [Étude de cas](/projets/educool-la-herse)
 - [Télécharger le jeu (code de la classe)](https://cool-bank-v4.vercel.app)
+- [Installer au collège (un clic, réseau du 49)](https://jonassuhard.com/cool-bank/CoolBank_college.cmd)
 
 ## Fiche du jeu
 
