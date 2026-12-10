@@ -93,6 +93,8 @@ export type Project = {
     label: string;
     href: string;
     external?: boolean;
+    /** Bouton affiché à côté du lien principal, en haut de la fiche. */
+    besidePrimary?: boolean;
   }>;
 };
 
@@ -829,7 +831,7 @@ export const projects: Project[] = [
     ],
     links: [
       { label: "Télécharger le jeu (code de la classe)", href: "https://cool-bank-v4.vercel.app", external: true },
-      { label: "Installer au collège (un clic, réseau du 49)", href: "https://jonassuhard.com/cool-bank/CoolBank_college.cmd", external: true },
+      { label: "Installer au collège (un clic, réseau du 49)", href: "https://jonassuhard.com/cool-bank/CoolBank_college.cmd", external: true, besidePrimary: true },
       { label: "Version Markdown", href: "/projects/educool-la-herse.md" }
     ]
   },

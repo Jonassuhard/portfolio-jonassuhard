@@ -127,6 +127,14 @@ export default async function ProjectDetailPage({ params }: PageProps) {
                 {primaryLink.label}
               </a>
             ) : null}
+            {project.links
+              .filter((link) => link.besidePrimary && link !== primaryLink)
+              .map((link) => (
+                <a className="button" key={link.href} href={link.href} target={link.external ? "_blank" : undefined}
+                  rel={link.external ? "noreferrer" : undefined}>
+                  {link.label}
+                </a>
+              ))}
             {project.mapHref ? (
               <a className="button" href={project.mapHref}>
                 {project.mapLabel ?? "Carte d'architecture"}
