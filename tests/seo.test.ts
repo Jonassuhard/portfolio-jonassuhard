@@ -100,37 +100,17 @@ test("Forward Deployed Engineer reste un objectif de progression", () => {
   }
 });
 
-test("le sitemap reflète la date de la dernière revue générale", () => {
+test("le sitemap reflète la date de la dernière modification de chaque page", () => {
   const entries = sitemap();
-  const modifiedOnGeneralReview = [
-    "https://jonassuhard.com/projets/educool-la-herse"
-  ];
-  const modifiedForJobRadar = [
-    "https://jonassuhard.com/",
-    "https://jonassuhard.com/recruteurs",
-    "https://jonassuhard.com/projets",
-    "https://jonassuhard.com/projets/job-radar",
-    "https://jonassuhard.com/llms.txt"
-  ];
-
-  for (const url of modifiedOnGeneralReview) {
-    const entry = entries.find((item) => item.url === url);
-    assert.ok(entry, `URL absente du sitemap : ${url}`);
-    assert.equal(new Date(entry.lastModified ?? 0).toISOString(), "2026-08-28T00:00:00.000Z");
+  const dateOf = (path: string) => {
+    const entry = entries.find((item) => item.url === `https://jonassuhard.com${path}`);
+    assert.ok(entry, `URL absente du sitemap : ${path}`);
+    return new Date(entry.lastModified ?? 0).toISOString().slice(0, 10);
+  };
+  for (const path of ["/", "/projets", "/projets/job-radar", "/projets/educool-la-herse", "/projets/educool-v2", "/preuves", "/llms.txt"]) {
+    assert.equal(dateOf(path), "2026-12-30", path);
   }
-
-  for (const url of modifiedForJobRadar) {
-    const entry = entries.find((item) => item.url === url);
-    assert.ok(entry, `URL absente du sitemap : ${url}`);
-    assert.equal(new Date(entry.lastModified ?? 0).toISOString(), "2026-08-31T00:00:00.000Z");
-  }
-
-  const untouched = entries.find(
-    (item) => item.url === "https://jonassuhard.com/competences"
-  );
-  assert.ok(untouched);
-  assert.equal(
-    new Date(untouched.lastModified ?? 0).toISOString(),
-    "2026-08-28T00:00:00.000Z"
-  );
+  assert.equal(dateOf("/recruteurs"), "2026-12-30");
+  assert.equal(dateOf("/competences"), "2026-08-28");
+  assert.equal(dateOf("/projets/iscom"), "2026-12-03");
 });

@@ -5,7 +5,7 @@
   "target_contract": "CDI",
   "seniority": "junior",
   "availability": "immédiatement",
-  "verified_at": "2026-08-28",
+  "verified_at": "2026-12-30",
   "current_profile": {
     "title": "Growth Engineer junior",
     "summary": "Je relie acquisition, IA appliquée et exécution produit pour livrer des outils web, automatisations et workflows LLM vérifiables."
@@ -49,11 +49,11 @@
     },
     "les_petites_griffes_limit": "Projet familial non facturé ; aucune vente à un client externe n'est prouvée ; mesures datées du 2026-08-01, non continues.",
     "cool_bank_la_herse_versions": {
-      "claim": "Cool Bank distingue V2 locale 3D, V3 web en reconstruction et V4 native Godot partiellement jouable.",
+      "claim": "Cool Bank distingue V2 locale 3D, V3 web en archive, V4 Godot installée sur des ordinateurs de l'école et V5 jouable sur Mac.",
       "status": "private-evidence",
       "verification_id": "cool-bank-la-herse-versions",
-      "checked_at": "2026-09-23",
-      "proof_note": "Sources privées relues ; nouvelles captures V4 du 21 septembre, sans nouvelle recette complète ni donnée de mineur."
+      "checked_at": "2026-12-30",
+      "proof_note": "Journaux privés relus le 30 décembre 2026 ; captures V5 du 29 décembre, sans donnée de mineur."
     },
     "cortex_bridge_preview_0_6_5": {
       "claim": "Tag public v0.6.5-preview.1 : preview non finalisée avec supervision des actions et suivi des fichiers transmis. Les résultats v0.6.1 restent historiques.",
@@ -142,17 +142,17 @@
       "case_study": "/projets/educool-v2",
       "markdown": "/projects/educool-v2.md",
       "live": "https://educool-v2.vercel.app",
-      "evidence": "Sources locales relues le 9 septembre 2026 ; captures de démonstration des 8 et 9 septembre, sans données réelles d'élèves.",
+      "evidence": "Journal de mise en ligne relu le 30 décembre 2026 ; captures du même jour sur une copie locale, élèves inventés.",
       "evidence_status": "private-evidence",
-      "limits": "Dernières améliorations locales non toutes déployées ; validation de production et sur appareils réels à poursuivre ; aucun gain pédagogique chiffré.",
+      "limits": "Une seule classe s'en sert ; contenus des fiches à relire par l'enseignante ; aucun gain pédagogique chiffré.",
       "confidentiality": "application à accès réservé ; captures avec élèves fictifs",
       "repo_status": "privé"
     },
     {
       "project": "Job Radar",
       "type": "radar d'offres déployé avec édition Community open source",
-      "purpose": "Rassembler les offres, retirer les doublons, expliquer le métier réel et indiquer la prochaine action sans laisser le système décider ou envoyer à la place de l'utilisateur.",
-      "period": "Juillet - septembre 2026",
+      "purpose": "Rassembler les offres, retirer les doublons, expliquer chaque note, préparer les dossiers et envoyer par mail ceux qui passent les contrôles.",
+      "period": "Juillet 2026 - en cours",
       "role": "conception produit, architecture, développement full-stack, déploiement cloud, sécurité et QA",
       "stack": [
         "Python",
@@ -177,8 +177,8 @@
         "job-radar-community-repo",
         "job-radar-community-beta-1"
       ],
-      "verified_at": "2026-08-31",
-      "limits": "Aucun envoi autonome. Application Assist n'est pas activé en production. La version personnelle et sa base restent privées ; l'édition Community ne prouve ni adoption externe ni résultat de recherche d'emploi. LinkedIn, Indeed et Welcome to the Jungle restent des imports manuels.",
+      "verified_at": "2026-12-30",
+      "limits": "L'envoi automatique se limite au mail, à partir de la note 60 ; captcha et comptes à créer restent à la main. La version personnelle et sa base restent privées ; l'édition Community ne prouve ni adoption externe ni résultat de recherche d'emploi. LinkedIn, Indeed et Welcome to the Jungle restent des imports manuels.",
       "confidentiality": "version personnelle privée ; captures publiques sur données fictives ; édition Community sans profil, CV, candidatures, e-mails ni historique privé",
       "repo_status": "édition Community publique sous licence MIT ; version personnelle privée"
     },
@@ -253,7 +253,7 @@
       ],
       "case_study": "/projets/educool-la-herse",
       "markdown": "/projects/educool-la-herse.md",
-      "evidence": "V2 vérifiée le 22/08/2026 ; parcours visuels V3 élève, banquier et professeure rejoués le 26/08/2026 avec des profils de démonstration.",
+      "evidence": "V4 : version 0.3.1 du 13 novembre 2026, banc multijoueur du 5 novembre. V5 : neuf îles contrôlées dans le jeu sur Mac le 30 décembre 2026.",
       "evidence_status": "private-evidence",
       "verification_id": "cool-bank-la-herse-versions",
       "versions": [
@@ -264,16 +264,21 @@
         },
         {
           "version": "V3",
-          "status": "Reconstruction web en cours de validation technique ; READY_FOR_HUMAN_RECIPE reste un objectif.",
+          "status": "Reconstruction web, gardée en archive.",
           "evidence": "État des sources relu le 23 septembre 2026 : carte Blender et interfaces en chantier, fluidité encore insuffisante dans le contrôle documenté."
         },
         {
           "version": "V4",
-          "status": "Migration Godot partiellement jouable, non finalisée",
-          "evidence": "Sources et journaux privés relus le 23 septembre ; restauration Mac et captures natives du 21 septembre. Aucun test enfant ni validation Windows revendiqué."
+          "status": "Installée sur des ordinateurs de l'école, non finalisée",
+          "evidence": "Version 0.3.1 du 13 novembre 2026 ; 18 scénarios multijoueur sur 21 au banc du 5 novembre."
+        },
+        {
+          "version": "V5",
+          "status": "Jouable sur Mac, pas encore à l'école",
+          "evidence": "Neuf îles et dix châteaux ; journal du projet relu le 30 décembre 2026."
         }
       ],
-      "limits": "V2 non prête en ligne ; V3 et V4 sans validation globale ni pilote en classe. Progression, fluidité et appareils scolaires restent à valider ; aucune utilité pédagogique chiffrée.",
+      "limits": "V4 lente dehors sur les vieux ordinateurs de l'école ; V5 non mesurée sur ces ordinateurs ; aucun pilote en classe ni résultat pédagogique revendiqué.",
       "confidentiality": "données enfants exclues ; captures publiques sans donnée de mineur",
       "repo_status": "privé — RGPD (données mineurs)"
     },

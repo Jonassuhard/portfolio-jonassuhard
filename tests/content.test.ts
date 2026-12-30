@@ -153,7 +153,7 @@ test("Job Radar distingue la version personnelle déployée de l'édition Commun
     project.architectureImage?.caption ?? "",
     /version personnelle[\s\S]*Vercel[\s\S]*Cloud Run[\s\S]*Turso/i
   );
-  assert.match(project.limits.join("\n"), /aucun envoi autonome|validation humaine/i);
+  assert.match(project.limits.join("\n"), /envoi automatique se limite au mail[\s\S]*captcha[\s\S]*à la main/i);
   assert.match(project.limits.join("\n"), /Application Assist[\s\S]*pas activé en production/i);
   assert.match(project.limits.join("\n"), /LinkedIn[\s\S]*Indeed[\s\S]*Welcome to the Jungle/i);
   assert.match(
@@ -299,13 +299,14 @@ test("Cool Bank distingue ses chantiers 3D avant ses statuts techniques", () => 
   assert.ok(project);
   assert.equal(project.title, "Cool Bank - donner vie à une banque de classe");
   assert.equal(project.fullColorMedia, true);
-  assert.match(project.heroImage?.src ?? "", /v4-ile-20261107/);
+  assert.match(project.heroImage?.src ?? "", /v5-mont-saint-michel-20261229/);
   assert.deepEqual(project.story?.roles.map((role) => role.title), [
     "L'élève",
     "Le banquier",
     "L'enseignante"
   ]);
   assert.deepEqual(project.story?.galleryGroups.map((group) => group.title), [
+    "V5, neuf îles à explorer",
     "V4, le jeu de la classe dans Godot",
     "V3, la reconstruction locale",
     "V2, la boucle 3D déjà jouable"
@@ -476,10 +477,10 @@ test("les projets utilisent les médias frais retenus lors de l'audit", () => {
 
   const bySlug = (slug: string) => projects.find((item) => item.slug === slug);
   assert.equal(bySlug("les-petites-griffes")?.video, "/assets/video/les-petites-griffes.mp4");
-  assert.equal(bySlug("battle-engine")?.video, "/assets/video/battle-bl05-20260923.mp4");
+  assert.equal(bySlug("battle-engine")?.video, "/assets/video/battle-saitama-escanor-20261118.mp4");
   assert.equal(
     bySlug("educool-la-herse")?.heroImage?.src,
-    "/assets/proof/educool/v4-ile-20261107.webp"
+    "/assets/proof/educool/v5-mont-saint-michel-20261229.webp"
   );
   assert.match(JSON.stringify(bySlug("educool-la-herse")?.story), /v2-house-20260822\.webp/);
   assert.match(JSON.stringify(bySlug("hoopsphere")?.gallery), /landing-20260908\.webp/);
@@ -487,7 +488,7 @@ test("les projets utilisent les médias frais retenus lors de l'audit", () => {
   assert.match(JSON.stringify(bySlug("claude-code-soul")?.gallery), /public-0-20260908\.webp/);
 });
 
-test("Cool Bank / La Herse expose séparément les versions V2, V3 et V4", () => {
+test("Cool Bank / La Herse expose séparément les versions V2 à V5", () => {
   const project = projects.find((item) => item.slug === "educool-la-herse") as
     | ((typeof projects)[number] & {
         versions?: Array<{ label: string; status: string; publicStatus?: string }>;
@@ -507,8 +508,9 @@ test("Cool Bank / La Herse expose séparément les versions V2, V3 et V4", () =>
 
   assert.ok(project);
   assert.equal(project.shortTitle, "Cool Bank / La Herse");
-  assert.deepEqual(project.versions?.map((version) => version.label), ["V2", "V3", "V4"]);
+  assert.deepEqual(project.versions?.map((version) => version.label), ["V2", "V3", "V4", "V5"]);
   assert.match(project.versions?.[2].publicStatus ?? "", /non finalisée/);
+  assert.match(project.versions?.[3].publicStatus ?? "", /pas encore à l'école/);
   assert.match(project.versions?.[0].status ?? "", /LOCAL_SINGLE_DEVICE_READY/);
   assert.match(project.versions?.[1].status ?? "", /READY_FOR_HUMAN_RECIPE/);
   assert.doesNotMatch(
@@ -518,11 +520,12 @@ test("Cool Bank / La Herse expose séparément les versions V2, V3 et V4", () =>
   assert.match(llms, /Cortex Bridge/);
   assert.match(llms, /Cool Bank \/ La Herse/);
   assert.match(llms, /V4[^\n]*installée sur des ordinateurs de l'école/);
-  assert.match(llms, /V5 est en cours/);
+  assert.match(llms, /V5[^\n]*pas encore à l'école/);
+  assert.doesNotMatch(llms, /n'envoie rien seul/);
   assert.match(project.versions?.[1].status ?? "", /objectif, pas un statut actuel/);
   assert.doesNotMatch(project.versions?.[1].publicStatus ?? "", /prêt pour des tests humains/);
   assert.match(markdown, /## Versions[\s\S]*### V2[\s\S]*### V3/);
-  assert.equal(machineProject.versions.length, 3);
+  assert.equal(machineProject.versions.length, 4);
 });
 
 test("aucun projet privé ne se présente comme copie publique", () => {

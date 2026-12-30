@@ -7,7 +7,7 @@
 | Format | Application pour l'enseignante |
 | Période | Depuis 2026, en cours |
 | Rôle de Jonas | Conception produit, interface, développement full-stack et vérification avec des données fictives |
-| Statut | Application à accès réservé, améliorations locales en cours |
+| Statut | En ligne avec un accès réservé, dernière version le 29 décembre 2026 |
 | Niveau de preuve | Preuves privées |
 | Stack | Next.js, React, TypeScript, Zustand, Firebase, Firestore, Cloud Functions, IndexedDB |
 
@@ -40,39 +40,42 @@ Educool V2 est réservé à l'enseignante. Cool Bank est un projet distinct, cen
 - Gestion des élèves et des matières, saisie des ceintures, appréciations et livrets.
 - Filtres de classe et formulaire d'ajout repliable.
 - Outils locaux de sauvegarde et assistant d'import avec prévisualisation et confirmation.
+- Livret complet en quatre pages A4, avec le livret scolaire officiel (LSU). L'écran, le PDF et l'impression sont identiques.
+- Appréciations refaites : une grille à cocher, plusieurs cases par ligne, puis le texte de l'enseignante.
+- Fiches avec corrigés ajoutées fin décembre 2026 : 484 fiches d'éveil, 66 dictées et 66 entraînements.
 
 ## Ce que ça prouve
 
-Interface réelle, captures de démonstration et code privé. Les écrans montrés viennent de la version locale.
+Une application en ligne pour une classe, des captures avec des élèves inventés et un code privé.
 
 - Partir d'une façon de travailler réelle pour construire les écrans.
 - Relier les données de classe aux documents de suivi.
 - Prévoir les erreurs de saisie, la sauvegarde et les retours en arrière.
 
-Sources locales relues le 9 septembre 2026. Captures issues des contrôles locaux des 8 et 9 septembre ; élèves fictifs. Ce contrôle du portfolio ne remplace pas la validation d'Educool.
+Journal de mise en ligne relu le 30 décembre 2026. Captures du même jour, prises sur une copie locale avec 24 élèves inventés.
 
 ## Visuels
 
-![Retrouver un élève et filtrer la classe. Capture locale du 9 septembre 2026, données fictives ; cadrage sur le haut de la liste.](/assets/proof/educool-v2/classe-20260909.webp)
+![La saisie des ceintures, une couleur par niveau. Capture du 30 décembre 2026, élèves inventés.](/assets/proof/educool-v2/saisie-20261230.webp)
 
-![La classe et ses filtres. Version locale du 9 septembre 2026, élèves fictifs, liste cadrée.](/assets/proof/educool-v2/classe-20260909.webp)
+![Le livret d'un élève inventé. Les tableaux se remplissent à partir de la saisie, sans recopie. Capture du 30 décembre 2026.](/assets/proof/educool-v2/livret-20261230.webp)
 
-![Ajouter un élève sans quitter la liste. Capture locale du 8 septembre 2026, formulaire vide et données de démonstration.](/assets/proof/educool-v2/formulaire-20260909.webp)
+![L'onglet des appréciations : la grille à cocher, puis le texte de l'enseignante. Capture du 30 décembre 2026, élève inventé.](/assets/proof/educool-v2/appreciations-20261230.webp)
 
-![Retrouver la classe sur mobile. Capture locale du 9 septembre 2026, élèves fictifs ; cadrage sur le haut de l'écran.](/assets/proof/educool-v2/mobile-20260909.webp)
+![La liste de la classe sur un téléphone. Capture du 30 décembre 2026, élèves inventés.](/assets/proof/educool-v2/mobile-20261230.webp)
 
 
 ## Résultats vérifiés
 
 - Une interface de travail qui réunit le suivi des élèves et la préparation des livrets.
-- Des captures locales de démonstration disponibles sans publier de données scolaires.
+- Version mise en ligne le 29 décembre 2026, avec une sauvegarde de la base juste avant.
 
 ## Limites
 
-- Les captures des 8 et 9 septembre 2026 montrent une version locale, pas une recette de production.
-- L'accès, la protection des données cloud et les parcours sur appareils réels restent à valider avant de qualifier la version de finalisée.
+- Les captures du 30 décembre 2026 viennent d'une copie locale remplie d'élèves inventés, jamais de la vraie classe.
+- Une seule classe s'en sert. Les contenus des fiches doivent encore être relus par l'enseignante.
 - Aucun gain de temps ni bénéfice pédagogique chiffré n'est revendiqué.
-- La liaison avec Cool Bank V3 est un chantier séparé, pas une fonction livrée ici.
+- Le lien avec Cool Bank V5 est prêt en copie locale, mais éteint.
 
 ## Liens
 

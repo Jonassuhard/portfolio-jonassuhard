@@ -81,7 +81,7 @@ export const projectDevlogs: Record<string, ProjectDevlog> = {
       { label: "Durée", value: "Depuis juin 2026 pour la première version. La V4 a commencé le 17 octobre 2026." },
       { label: "Moteur et outils", value: "Godot 4.6, GDScript, Blender, Python, Firebase, Vercel" },
       { label: "Plateformes", value: "Windows 64 bits, Windows 32 bits pour les vieux PC, Mac" },
-      { label: "Version", value: "0.3.1, publiée le 13 novembre 2026. La V5 est en cours." }
+      { label: "Version", value: "0.3.1 à l'école, publiée le 13 novembre 2026. La V5 tourne sur mon Mac." }
     ],
     pillarsTitle: "Les quatre piliers du jeu.",
     pillars: [
@@ -102,9 +102,9 @@ export const projectDevlogs: Record<string, ProjectDevlog> = {
         text: "Les ordinateurs de la classe ont plus de dix ans. Un jeu qui rame sur ces machines ne sert à rien, même s'il est beau sur la mienne."
       }
     ],
-    versionsTitle: "L'histoire en quatre versions.",
+    versionsTitle: "L'histoire en cinq versions.",
     versionsLead:
-      "J'ai refait Cool Bank trois fois. Je garde les anciennes versions sur cette page parce qu'elles expliquent la dernière.",
+      "J'ai refait Cool Bank quatre fois. Je garde les anciennes versions sur cette page parce qu'elles expliquent la dernière.",
     versions: [
       {
         label: "V1",
@@ -155,9 +155,26 @@ export const projectDevlogs: Record<string, ProjectDevlog> = {
           "J'ai quitté le navigateur pour un vrai moteur de jeu, Godot. Le jeu s'installe sur l'ordinateur, se met à jour tout seul et se joue seul ou avec la classe.",
           "C'est la version installée à l'école. Huit versions sont sorties entre le 5 et le 13 novembre 2026."
         ],
-        kept: "Tout ce qui précède, dans un moteur fait pour ça. La suite de la page la raconte étape par étape.",
+        kept: "Tout ce qui précède, dans un moteur fait pour ça. Plus bas, la page raconte cette version étape par étape.",
         media: [
           image("v4-bourg-20261105", "V4, la place du marché et l'interface du joueur. Profil de démonstration, capture du 5 novembre 2026.", 1440, 1003)
+        ]
+      },
+      {
+        label: "V5",
+        period: "Depuis fin novembre 2026",
+        name: "Neuf îles autour du bourg",
+        text: [
+          "J'ai ajouté neuf îles autour du bourg, inspirées de vraies îles : le Mont-Saint-Michel, Noirmoutier, Ouessant, Yeu, la Corse, La Réunion, Moorea, Saint-Honorat et Saint-Pierre-et-Miquelon. Chacune a ses roches, ses maisons, ses murets et sa carte.",
+          "Il y a maintenant dix châteaux, un par matière. Les questions suivent la ceinture de l'élève, avec 770 questions de géographie, 660 d'histoire, 320 de sciences et 190 d'éducation civique, en plus des maths et du français.",
+          "Cette version tourne sur mon Mac. Je ne l'ai pas encore livrée à l'école."
+        ],
+        kept: "Les règles de la V4. L'argent, les ceintures, les habitants et le serveur de classe viennent de là.",
+        media: [
+          image("v5-la-reunion-20261229", "V5, La Réunion vue du ciel, avec le volcan et les cirques. Capture du jeu du 29 décembre 2026.", 1600, 900),
+          image("v5-saint-pierre-20261229", "V5, le port de Saint-Pierre-et-Miquelon.", 1600, 900),
+          image("v5-ouessant-20261229", "V5, Ouessant et son phare rayé.", 1600, 900),
+          image("v5-moorea-20261229", "V5, Moorea, changée en îles flottantes reliées par des racines.", 1600, 900)
         ]
       }
     ],
@@ -315,6 +332,8 @@ export const projectDevlogs: Record<string, ProjectDevlog> = {
     ],
     numbersTitle: "Les chiffres, avec leur source.",
     numbers: [
+      { value: "9", label: "îles finies dans la V5 au 30 décembre 2026", source: "journal du projet" },
+      { value: "1 940", label: "questions de géographie, histoire, sciences et éducation civique dans la V5", source: "journal du projet" },
       { value: "1 132", label: "commits dans le dépôt du jeu, du 17 octobre au 14 novembre 2026", source: "historique git" },
       { value: "732", label: "tickets numérotés depuis l'audit du 25 octobre 2026", source: "suivi des tickets" },
       { value: "8", label: "versions publiées entre le 5 et le 13 novembre", source: "journal des versions" },
@@ -336,7 +355,7 @@ export const projectDevlogs: Record<string, ProjectDevlog> = {
       },
       {
         title: "Refaire coûte cher",
-        text: "Trois reconstructions en cinq mois, c'est beaucoup. Chaque fois j'ai gardé ce qui marchait, la monnaie, les ceintures, la carte. J'aurais gagné du temps en choisissant un vrai moteur de jeu plus tôt."
+        text: "Quatre reconstructions en six mois, c'est beaucoup. Chaque fois j'ai gardé ce qui marchait, la monnaie, les ceintures, la carte. J'aurais gagné du temps en choisissant un vrai moteur de jeu plus tôt."
       },
       {
         title: "Un agent qui dit « fait » n'a rien prouvé",
@@ -345,9 +364,9 @@ export const projectDevlogs: Record<string, ProjectDevlog> = {
     ],
     nextTitle: "La suite du chantier.",
     next: [
-      "Finir la V5, commencée fin novembre 2026. L'île et le château sont refaits, 21 habitants du bourg ont une maison, un travail et des horaires. La cible est un PC d'école de 2016, en 1280 × 720.",
-      "Rendre le jeu fluide dehors sur les ordinateurs de l'école et raccourcir le premier chargement.",
-      "Publier les châteaux, puis brancher tous les sons.",
+      "Mesurer la V5 sur un ordinateur de l'école. Sur mon Mac, le bourg tourne entre 18 et 25 images par seconde, c'est encore trop peu. La cible est un PC de 2016, en 1280 × 720.",
+      "Préparer la version Windows de la V5 après la rentrée de janvier, avec un premier chargement plus court.",
+      "Relier la V5 à l'outil de l'enseignante. Le lien marche en copie locale, il est encore éteint.",
       "Rejouer le banc de la classe en ligne au complet, puis une séance de deux heures.",
       "Finir la version tablette, encore en essai.",
       "Mesurer ce que les élèves comprennent et retiennent. Aujourd'hui, je n'ai aucun chiffre là-dessus et je n'en avance aucun."

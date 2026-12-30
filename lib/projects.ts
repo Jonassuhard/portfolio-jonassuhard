@@ -207,7 +207,7 @@ export const pageMeta = (opts: {
 export const projects: Project[] = [
   {
     slug: "job-radar",
-    stateNote: "Je m'en sers pour ma propre recherche. La version en ligne est privée, et l'édition Community est sur GitHub depuis fin août 2026, en beta, avec ses tests. LinkedIn, Indeed et Welcome to the Jungle ne sont pas lus automatiquement, j'importe leurs offres à la main. Je n'ai pas encore assez de recul pour dire si l'outil me fait gagner du temps.",
+    stateNote: "Je m'en sers tous les matins pour ma propre recherche. Depuis novembre 2026, il envoie seul un mail de candidature quand la note atteint 60 et que ses contrôles passent. Les autres dossiers attendent que je les dépose. Ma version est privée, et l'édition Community est sur GitHub depuis fin août 2026, en beta, avec ses tests. LinkedIn, Indeed et Welcome to the Jungle ne sont pas lus automatiquement, j'importe leurs offres à la main. Je n'ai pas encore assez de recul pour dire si l'outil me fait gagner du temps.",
     roleSummary: "J'ai conçu le parcours, développé l'application avec l'aide de l'IA et vérifié ses principaux usages. Le classement repose sur des règles explicites, pas sur l'avis d'un modèle.",
     title: "Job Radar - trier les offres et suivre mes candidatures",
     shortTitle: "Job Radar",
@@ -232,7 +232,7 @@ export const projects: Project[] = [
     },
     architectureTitle: "Deux versions, un même principe : expliquer chaque décision.",
     architectureLead:
-      "La version personnelle tourne dans le cloud. L'édition Community reste locale et utilise un corpus fictif. Les deux gardent la décision finale côté humain.",
+      "La version personnelle a une interface et une API dans le cloud, et un passage quotidien sur mon Mac. L'édition Community reste locale et utilise un corpus fictif.",
     fullColorMedia: true,
     cardStatus: "Version personnelle déployée, édition Community publique",
     repoStatus: "Version personnelle privée, édition Community publique sous licence MIT (github.com/Jonassuhard/job-radar-community)",
@@ -240,7 +240,7 @@ export const projects: Project[] = [
     mapHref: "/job-radar/architecture-map.html",
     mapLabel: "Carte d'architecture",
     evidenceNote:
-      "Sources personnelles relues le 23 septembre 2026 : classement et contrôle de fraîcheur des offres renforcés localement, sans assimiler ces travaux au code cloud déployé. La preuve de déploiement du 25 août et les captures fictives du 8 septembre restent datées. Community v0.1.0-beta.1 reste la version publique : 336 tests backend, 36 frontend et 37 E2E sans échec ; 8 E2E ignorés intentionnellement dans cette preuve historique.",
+      "Règle d'envoi et rapport du matin relus le 30 décembre 2026. Le passage quotidien tourne sur mon Mac. La preuve de déploiement du 25 août et les captures fictives du 8 septembre restent datées. Community v0.1.0-beta.1 reste la version publique : 336 tests backend, 36 frontend et 37 E2E sans échec ; 8 E2E ignorés intentionnellement dans cette preuve historique.",
     metaDescription:
       "Job Radar réunit les offres d'emploi, explique leur classement et suit les candidatures. Un projet personnel avec une édition open source sur données fictives.",
     cardLine:
@@ -256,14 +256,14 @@ export const projects: Project[] = [
       ]
     },
     intention: {
-      title: "Classer les offres sans décider à ma place.",
+      title: "Classer les offres et me dire pourquoi.",
       lead:
-        "Je consulte une offre, les raisons de son classement et les informations qui manquent. Je décide ensuite de préparer un dossier. La collecte ne déclenche aucun envoi de candidature.",
+        "Chaque note montre ses raisons et ce qui manque. Sous 60, rien ne part. À partir de 60, l'outil prépare un dossier. Il l'envoie par mail si ses contrôles passent, sinon il me le laisse.",
       items: [
         "Séparer pertinence, confiance dans les données et fraîcheur de l'offre.",
         "Montrer les extraits qui justifient la note et le niveau réel du poste.",
         "Faire remonter une courte file d'actions plutôt qu'un tableau infini.",
-        "Garder une validation humaine avant la préparation et l'envoi d'une candidature."
+        "S'arrêter devant un captcha, un compte à créer ou un doute, et me passer la main."
       ]
     },
     architecture: [
@@ -316,7 +316,7 @@ export const projects: Project[] = [
     proofLine:
       "Un besoin personnel transformé en outil de travail, avec un classement explicable, un suivi des démarches et une édition publique sur données fictives.",
     summary:
-      "J'ai construit la version personnelle de Job Radar pour réunir les offres, comprendre lesquelles examiner et suivre mes candidatures. Je garde le choix du dossier et le geste final d'envoi. Une édition Community partage le noyau avec des données fictives.",
+      "J'ai construit la version personnelle de Job Radar pour réunir les offres, comprendre lesquelles examiner et suivre mes candidatures. Au-dessus d'un seuil, l'outil prépare le dossier et l'envoie par mail si ses contrôles passent. Sinon, c'est moi qui le dépose. Une édition Community partage le noyau avec des données fictives.",
     stack: ["Python", "FastAPI", "React", "Turso", "Cloud Run", "Vercel", "Playwright"],
     recruiterProof: [
       "Partir d'un besoin concret et relier collecte, classement et suivi dans une même application.",
@@ -326,7 +326,7 @@ export const projects: Project[] = [
     constraints: [
       "Ne collecter automatiquement que les sources et APIs qui l'autorisent.",
       "Garder le profil, les documents et les candidatures hors du dépôt public.",
-      "Ne jamais laisser un score ou un agent envoyer une candidature à la place de l'utilisateur.",
+      "Ne jamais contourner un captcha, créer un compte ou saisir un mot de passe.",
       "Conserver un chemin local et reproductible pour l'édition Community."
     ],
     decisions: [
@@ -346,9 +346,9 @@ export const projects: Project[] = [
         rejected: "Nettoyer à la main une copie du dépôt privé avec un risque de fuite."
       },
       {
-        decision: "Validation humaine avant toute action externe",
-        why: "Le produit prépare et explique ; l'utilisateur garde le contrôle du dossier et du dernier geste.",
-        rejected: "Une auto-candidature autonome."
+        decision: "Envoyer seul uniquement quand tous les contrôles passent",
+        why: "Un dossier prêt qui attend ne sert à rien. L'outil envoie donc le mail quand la note atteint 60, que la lettre et la langue sont bonnes et qu'aucun envoi n'existe déjà pour ce poste.",
+        rejected: "Envoyer en masse, ou contourner un captcha pour aller plus vite."
       }
     ],
     delivered: [
@@ -356,6 +356,8 @@ export const projects: Project[] = [
       "J'ai séparé la pertinence d'une offre de la fiabilité des informations. Chaque classement doit pouvoir être expliqué et vérifié.",
       "Une erreur concrète : des candidatures envoyées hors de l'application manquaient au suivi. Le rapprochement du 12 septembre a réintégré six candidatures à partir des justificatifs, en conservant leur origine externe sans inventer une validation dans l'outil.",
       "Depuis septembre 2026, des contrôles locaux du CV et des preuves manquantes dans la fiche offre et les documents, sans modifier le score ni déclencher un envoi.",
+      "Depuis novembre 2026, un passage chaque matin : lire les réponses dans la boîte mail, collecter, noter, préparer les dossiers, envoyer ceux qui passent les contrôles, puis écrire un rapport.",
+      "Un verrou par poste, posé avant chaque envoi, pour ne jamais candidater deux fois à la même offre.",
       "Une infrastructure privée Vercel, Cloud Run, Turso et Google Drive avec tâches planifiées.",
       "Une édition Community MIT, installable localement avec corpus fictif et preuve de release."
     ],
@@ -367,7 +369,7 @@ export const projects: Project[] = [
       "Édition Community : 20 combinaisons route/viewport sans violation Axe ni débordement."
     ],
     limits: [
-      "Aucun envoi autonome : la préparation et l'envoi final restent sous validation humaine.",
+      "L'envoi automatique se limite au mail, à partir de 60. Un formulaire avec captcha ou compte à créer reste à déposer à la main.",
       "Application Assist est testé localement mais n'est pas activé en production.",
       "LinkedIn, Indeed et Welcome to the Jungle restent des imports manuels ; Job Radar ne les scrape pas automatiquement.",
       "La version personnelle et sa base ne sont pas publiques ; les captures du portfolio utilisent uniquement des données fictives.",
@@ -520,27 +522,27 @@ export const projects: Project[] = [
   },
   {
     slug: "educool-v2",
-    stateNote: "L'application existe et son accès est réservé à l'enseignante. Les dernières améliorations tournent sur ma machine et ne sont pas toutes en ligne. Je n'avance aucun gain de temps tant que personne ne l'a mesuré.",
+    stateNote: "La version du 29 décembre 2026 est en ligne, avec un accès réservé à l'enseignante. Une partie des fiches attend encore sa relecture. Je n'avance aucun gain de temps tant que personne ne l'a mesuré.",
     title: "Educool V2 - suivre les acquis de la classe",
     shortTitle: "Educool V2",
     type: "Application pour l'enseignante",
     period: "Depuis 2026, en cours",
     role: "Conception produit, interface, développement full-stack et vérification avec des données fictives",
     roleSummary: "Je transforme les besoins de l'enseignante en écrans pour suivre les élèves, saisir les acquis et préparer les livrets.",
-    status: "Application à accès réservé, améliorations locales en cours",
+    status: "En ligne avec un accès réservé, dernière version le 29 décembre 2026",
     cardStatus: "Outil enseignant",
     evidenceLevel: "private",
     tier: 1,
     image: "/assets/cards/educool-v2-duotone-20261113-art.webp",
     fullColorMedia: true,
     heroImage: {
-      src: "/assets/proof/educool-v2/classe-20260909.webp",
-      caption: "Retrouver un élève et filtrer la classe. Capture locale du 9 septembre 2026, données fictives ; cadrage sur le haut de la liste.",
-      width: 1440, height: 1000
+      src: "/assets/proof/educool-v2/saisie-20261230.webp",
+      caption: "La saisie des ceintures, une couleur par niveau. Capture du 30 décembre 2026, élèves inventés.",
+      width: 1258, height: 873
     },
     cardLine: "Suivre les acquis des élèves et préparer leurs livrets dans un même outil.",
     summary: "Un outil pour l'enseignante : retrouver un élève, saisir ses ceintures de compétences et préparer ses livrets, sans multiplier les tableaux.",
-    proofLine: "Interface réelle, captures de démonstration et code privé. Les écrans montrés viennent de la version locale.",
+    proofLine: "Une application en ligne pour une classe, des captures avec des élèves inventés et un code privé.",
     need: {
       title: "Saisir une fois, retrouver l'information",
       lead: "L'enseignante suit les acquis de chaque élève avec des ceintures de compétences. Le besoin : relier cette saisie aux livrets, sans recopier les mêmes informations partout.",
@@ -553,23 +555,23 @@ export const projects: Project[] = [
     },
     stack: ["Next.js", "React", "TypeScript", "Zustand", "Firebase", "Firestore", "Cloud Functions", "IndexedDB"],
     recruiterProof: ["Partir d'une façon de travailler réelle pour construire les écrans.", "Relier les données de classe aux documents de suivi.", "Prévoir les erreurs de saisie, la sauvegarde et les retours en arrière."],
-    constraints: ["Les données scolaires ne doivent pas apparaître dans le portfolio.", "Les livrets existants imposent de conserver leur mise en page.", "Les dernières améliorations locales ne sont pas toutes déployées."],
+    constraints: ["Les données scolaires ne doivent pas apparaître dans le portfolio.", "Les livrets existants imposent de conserver leur mise en page.", "L'écran, le PDF et la feuille imprimée doivent être identiques."],
     decisions: [
       { decision: "Replier les formulaires secondaires", why: "Laisser la liste des élèves visible avant d'ajouter une fiche.", rejected: "Un formulaire ouvert en permanence au-dessus de la classe." },
       { decision: "Distinguer sauvegarde locale et synchronisation", why: "Un message doit décrire ce que l'application a réellement enregistré.", rejected: "Afficher un succès avant confirmation de la sauvegarde." },
       { decision: "Demander une confirmation avant un import", why: "L'enseignante doit pouvoir vérifier ce qui va changer.", rejected: "Appliquer silencieusement les données d'un fichier." }
     ],
-    delivered: ["Gestion des élèves et des matières, saisie des ceintures, appréciations et livrets.", "Filtres de classe et formulaire d'ajout repliable.", "Outils locaux de sauvegarde et assistant d'import avec prévisualisation et confirmation."],
-    results: ["Une interface de travail qui réunit le suivi des élèves et la préparation des livrets.", "Des captures locales de démonstration disponibles sans publier de données scolaires."],
-    limits: ["Les captures des 8 et 9 septembre 2026 montrent une version locale, pas une recette de production.", "L'accès, la protection des données cloud et les parcours sur appareils réels restent à valider avant de qualifier la version de finalisée.", "Aucun gain de temps ni bénéfice pédagogique chiffré n'est revendiqué.", "La liaison avec Cool Bank V3 est un chantier séparé, pas une fonction livrée ici."],
+    delivered: ["Gestion des élèves et des matières, saisie des ceintures, appréciations et livrets.", "Filtres de classe et formulaire d'ajout repliable.", "Outils locaux de sauvegarde et assistant d'import avec prévisualisation et confirmation.", "Livret complet en quatre pages A4, avec le livret scolaire officiel (LSU). L'écran, le PDF et l'impression sont identiques.", "Appréciations refaites : une grille à cocher, plusieurs cases par ligne, puis le texte de l'enseignante.", "Fiches avec corrigés ajoutées fin décembre 2026 : 484 fiches d'éveil, 66 dictées et 66 entraînements."],
+    results: ["Une interface de travail qui réunit le suivi des élèves et la préparation des livrets.", "Version mise en ligne le 29 décembre 2026, avec une sauvegarde de la base juste avant."],
+    limits: ["Les captures du 30 décembre 2026 viennent d'une copie locale remplie d'élèves inventés, jamais de la vraie classe.", "Une seule classe s'en sert. Les contenus des fiches doivent encore être relus par l'enseignante.", "Aucun gain de temps ni bénéfice pédagogique chiffré n'est revendiqué.", "Le lien avec Cool Bank V5 est prêt en copie locale, mais éteint."],
     repoStatus: "Dépôt privé : application et données scolaires.",
     liveLabel: "Application à accès réservé",
-    evidenceNote: "Sources locales relues le 9 septembre 2026. Captures issues des contrôles locaux des 8 et 9 septembre ; élèves fictifs. Ce contrôle du portfolio ne remplace pas la validation d'Educool.",
+    evidenceNote: "Journal de mise en ligne relu le 30 décembre 2026. Captures du même jour, prises sur une copie locale avec 24 élèves inventés.",
     metaDescription: "Educool V2 : un outil pour suivre les élèves, saisir les compétences et préparer les livrets. Projet de Jonas Suhard, écrans réels avec données fictives.",
     gallery: [
-      { src: "/assets/proof/educool-v2/classe-20260909.webp", caption: "La classe et ses filtres. Version locale du 9 septembre 2026, élèves fictifs, liste cadrée.", width: 1440, height: 1000 },
-      { src: "/assets/proof/educool-v2/formulaire-20260909.webp", caption: "Ajouter un élève sans quitter la liste. Capture locale du 8 septembre 2026, formulaire vide et données de démonstration.", width: 1440, height: 1000 },
-      { src: "/assets/proof/educool-v2/mobile-20260909.webp", caption: "Retrouver la classe sur mobile. Capture locale du 9 septembre 2026, élèves fictifs ; cadrage sur le haut de l'écran.", width: 390, height: 844 }
+      { src: "/assets/proof/educool-v2/livret-20261230.webp", caption: "Le livret d'un élève inventé. Les tableaux se remplissent à partir de la saisie, sans recopie. Capture du 30 décembre 2026.", width: 1258, height: 873 },
+      { src: "/assets/proof/educool-v2/appreciations-20261230.webp", caption: "L'onglet des appréciations : la grille à cocher, puis le texte de l'enseignante. Capture du 30 décembre 2026, élève inventé.", width: 1258, height: 873 },
+      { src: "/assets/proof/educool-v2/mobile-20261230.webp", caption: "La liste de la classe sur un téléphone. Capture du 30 décembre 2026, élèves inventés.", width: 390, height: 844 }
     ],
     links: [
       { label: "Version Markdown", href: "/projects/educool-v2.md" },
@@ -579,31 +581,31 @@ export const projects: Project[] = [
   },
   {
     slug: "educool-la-herse",
-    stateNote: "La V4 (version 0.3.1 du 13 novembre 2026) est installée sur des ordinateurs de l'école. Elle rame encore dehors sur les plus vieux postes. Je travaille depuis fin novembre sur la V5, qui refait l'île et le château et vise un PC d'école avec une carte graphique de 2016. Les mesures viennent d'élèves simulés. Aucune séance en classe n'a encore été mesurée.",
+    stateNote: "La V4 (version 0.3.1 du 13 novembre 2026) est installée sur des ordinateurs de l'école. Elle rame encore dehors sur les plus vieux postes. La V5, commencée fin novembre, tourne sur mon Mac avec neuf îles et dix châteaux. Elle n'est pas encore à l'école, et je n'ai pas mesuré sa vitesse sur un poste de la classe. Aucune séance en classe n'a encore été mesurée.",
     roleSummary: "J'ai conçu le jeu, dirigé les agents IA qui l'écrivent, testé chaque version et relié le jeu à l'outil de l'enseignante.",
     title: "Cool Bank - donner vie à une banque de classe",
     shortTitle: "Cool Bank / La Herse",
     type: "Jeu scolaire 3D multijoueur (Godot) + outil enseignant",
     period: "Depuis juin 2026",
     role: "Conception du jeu, direction, pilotage d'agents IA, tests, mises en ligne",
-    status: "V4 dans Godot (version 0.3.1 du 13 novembre 2026) installée sur des ordinateurs de l'école ; V5 en cours depuis fin novembre",
+    status: "V4 dans Godot (version 0.3.1 du 13 novembre 2026) installée sur des ordinateurs de l'école ; V5 jouable sur mon Mac, neuf îles finies le 30 décembre 2026",
     evidenceLevel: "private",
     tier: 1,
     image: "/assets/cards/educool-la-herse-duotone-20261113-art.webp",
     heroImage: {
-      src: "/assets/proof/educool/v4-ile-20261107.webp",
-      caption: "L'île de Cool Bank V4, avec le bourg au centre et les trois châteaux au nord. Capture du jeu du 7 novembre 2026.",
+      src: "/assets/proof/educool/v5-mont-saint-michel-20261229.webp",
+      caption: "Cool Bank V5, le Mont-Saint-Michel vu depuis Tombelaine. Capture du jeu du 29 décembre 2026.",
       width: 1600,
       height: 900
     },
     fullColorMedia: true,
-    cardStatus: "V4 installée à l'école, V5 en cours",
+    cardStatus: "V4 installée à l'école, V5 jouable en local",
     repoStatus: "Dépôts privés, données scolaires exclues des preuves",
     liveLabel: "Jeu réservé à la classe, accès par code",
     evidenceNote:
-      "Sources relues le 14 novembre 2026 : suivi des tickets, journal des versions, bilan de la version 0.3.1, banc multijoueur du 5 novembre et mesure sur un poste d'élève. La V4 est le jeu en cours ; V1, V2 et V3 restent des archives. Le jeu et son site sont réservés à la classe. Tous les élèves visibles dans les images sont inventés. Aucun résultat pédagogique n'est revendiqué.",
+      "V5 : journal du projet relu le 30 décembre 2026. V4 : sources relues le 14 novembre 2026, avec le banc multijoueur du 5 novembre et la mesure sur un poste d'élève. V1, V2 et V3 restent des archives. Le jeu et son site sont réservés à la classe. Tous les élèves visibles dans les images sont inventés. Aucun résultat pédagogique n'est revendiqué.",
     metaDescription:
-      "Cool Bank V4 : un jeu 3D multijoueur fait dans Godot pour une classe de CM1-CM2, avec banque de classe, quêtes, ceintures et outils pour l'enseignante.",
+      "Cool Bank : un jeu 3D multijoueur fait dans Godot pour une classe de CM1-CM2, avec banque de classe, quêtes, ceintures et outils pour l'enseignante.",
     cardLine:
       "Un jeu 3D de classe fait dans Godot : les élèves gagnent des cools, les placent à la banque et font grandir leur maison, jusqu'à 30 dans la même partie.",
     story: {
@@ -630,7 +632,18 @@ export const projects: Project[] = [
       ],
       "galleryGroups": [
         {
-          kicker: "Version actuelle",
+          kicker: "Version en chantier",
+          title: "V5, neuf îles à explorer",
+          description: "Captures du jeu du 29 décembre 2026, sur mon Mac. Les personnages sont inventés. La V5 n'est pas encore installée à l'école.",
+          featuredFirst: true,
+          images: [
+            { src: "/assets/proof/educool/v5-saint-pierre-20261229.webp", caption: "V5 : le port de Saint-Pierre-et-Miquelon, ses maisons de couleur et son phare rouge.", width: 1600, height: 900 },
+            { src: "/assets/proof/educool/v5-ouessant-20261229.webp", caption: "V5 : Ouessant et son phare rayé.", width: 1600, height: 900 },
+            { src: "/assets/proof/educool/v5-noirmoutier-20261229.webp", caption: "V5 : le bourg de Noirmoutier, avec le four à pain, le puits et les marais au fond.", width: 1600, height: 900 }
+          ]
+        },
+        {
+          kicker: "Version installée",
           title: "V4, le jeu de la classe dans Godot",
           description: "Captures natives du 5 novembre 2026 sur des profils de démonstration : la banque, le profil allégé pour les vieux iPad et le site privé de la classe. Elles montrent le jeu en cours, pas une version finale ni un usage en classe.",
           featuredFirst: true,
@@ -726,11 +739,11 @@ export const projects: Project[] = [
       {
         label: "V3",
         name: "Reconstruction séparée plus large",
-        publicStatus: "Reconstruction en cours de validation technique",
+        publicStatus: "Archive, remplacée par la V4",
         status:
           "Chantier de septembre non validé intégralement ; READY_FOR_HUMAN_RECIPE reste un objectif, pas un statut actuel",
         summary:
-          "La V3 est une reconstruction séparée, avec une carte et un périmètre plus larges. Le travail actuel porte sur le monde, les déplacements et les interfaces. La validation technique complète, puis les essais avec les utilisateurs, restent à faire.",
+          "La V3 est une reconstruction séparée, avec une carte et un périmètre plus larges. Le travail portait sur le monde, les déplacements et les interfaces. En octobre 2026, j'ai quitté le navigateur pour Godot. La V3 n'a jamais eu de validation complète.",
         evidence: [
           "Sources relues le 23 septembre : le travail de septembre porte notamment sur la carte Blender, le terrain et les commandes à l'écran. La fluidité reste insuffisante dans le contrôle documenté ; aucun verdict global actuel n'est acquis.",
           "Recette visuelle du 26/08/2026 : trois rôles entrés dans le monde, mouvements réels et 396 placements chargés.",
@@ -745,9 +758,9 @@ export const projects: Project[] = [
       {
         label: "V4",
         name: "Le jeu de la classe dans Godot",
-        publicStatus: "Version en cours, testée au banc, non finalisée",
-        status: "Version actuelle ; aucun verdict global de jeu terminé ni pilote en classe",
-        summary: "La V4 est le jeu en cours, refait dans Godot 4.6.2 : quêtes, banque, terrains, maisons, ceintures, habitants, marché, mine, pêche et vol. Un serveur de classe réunit jusqu'à 30 élèves, avec les commandes de l'enseignante et le lien avec Educool. Le jeu est construit à la main avec plusieurs agents Claude coordonnés, un ticket et une preuve par correctif.",
+        publicStatus: "Installée sur des ordinateurs de l'école, non finalisée",
+        status: "Version installée à l'école ; aucun verdict global de jeu terminé ni pilote en classe",
+        summary: "La V4 est le jeu refait dans Godot 4.6.2 : quêtes, banque, terrains, maisons, ceintures, habitants, marché, mine, pêche et vol. Un serveur de classe réunit jusqu'à 30 élèves, avec les commandes de l'enseignante et le lien avec Educool. Le jeu est construit à la main avec plusieurs agents Claude coordonnés, un ticket et une preuve par correctif.",
         evidence: [
           "Banc multijoueur du 5 novembre 2026 : 18 scénarios sur 21 passent (30 élèves connectés en 15,1 s, coupure réseau de 10 s, 10 % de pertes, doublons, triche, ordres de l'enseignante reçus en moins de 400 ms par 23 élèves).",
           "Profil « vieil iPad » mesuré sur Mac aux 6 points les plus chargés : environ 70 % d'appels de dessin et 55 % de triangles en moins.",
@@ -758,6 +771,23 @@ export const projects: Project[] = [
           "Le profil iPad reste 2,7 à 2,9 fois au-dessus du budget d'appels de dessin et ne réduit pas encore la mémoire ; aucun essai sur un vrai iPad.",
           "Sur un poste d'élève, la version 0.3.2 pas encore publiée reste lente dehors (11 à 13 images par seconde, un poste et un lancement, le 14 novembre 2026) et le premier chargement après une mise à jour prend 9 minutes."
         ]
+      },
+      {
+        label: "V5",
+        name: "Neuf îles et dix châteaux",
+        publicStatus: "Jouable sur mon Mac, pas encore à l'école",
+        status: "Version du 30 décembre 2026 sur Mac ; aucun paquet Windows livré à l'école",
+        summary: "La V5 garde les règles de la V4 et refait le monde. Autour du bourg, neuf îles reprennent de vraies îles : le Mont-Saint-Michel, Noirmoutier, Ouessant, Yeu, la Corse, La Réunion, Moorea, Saint-Honorat et Saint-Pierre-et-Miquelon. Dix châteaux, un par matière, posent des questions adaptées à la ceinture de l'élève.",
+        evidence: [
+          "Neuf îles contrôlées dans le vrai jeu, sans erreur de script, le 30 décembre 2026.",
+          "1 940 questions en géographie, histoire, sciences et éducation civique, en plus des maths et du français.",
+          "Contrôles automatiques du 23 décembre 2026 : 91 réussis sur 92, un sauté, aucun échec."
+        ],
+        limits: [
+          "Sur mon Mac, le bourg tourne entre 18 et 25 images par seconde. C'est encore trop peu.",
+          "La vitesse sur un ordinateur de l'école n'est pas mesurée.",
+          "Le lien avec Educool est prêt en copie locale, mais éteint."
+        ]
       }
     ],
     notMeasured: [
@@ -765,7 +795,7 @@ export const projects: Project[] = [
       "Gain de temps pour l'enseignante : non chiffré publiquement."
     ],
     proofLine:
-      "La V4 réunit une classe entière dans un jeu Godot, avec un multijoueur testé au banc comme dans un studio (mauvais réseau, charge, triche). V2 et V3 restent des archives. Aucune efficacité pédagogique ni utilisation en classe n'est revendiquée.",
+      "La V4 réunit une classe entière dans un jeu Godot, avec un multijoueur testé au banc comme dans un studio (mauvais réseau, charge, triche). La V5 refait le monde avec neuf îles et tourne sur mon Mac. V2 et V3 restent des archives. Aucune efficacité pédagogique ni utilisation en classe n'est revendiquée.",
     summary:
       "Une banque de classe transformée en jeu 3D multijoueur : les élèves gagnent des cools, les placent à la banque et font grandir leur maison, pendant que l'enseignante garde la main sur la partie.",
     stack: ["Godot 4.6", "GDScript", "Blender", "Python", "Educool", "Firebase", "Vercel", "TypeScript", "Three.js", "Next.js", "Playwright"],
@@ -809,10 +839,11 @@ export const projects: Project[] = [
       }
     ],
     delivered: [
+      "V5 : neuf îles, dix châteaux, 1 940 questions hors maths et français, 45 gestes de sorts et un suivi de classe sans prénom.",
       "V4 : jeu Godot avec quêtes, banque, terrains, maisons, 11 ceintures, habitants, marché, mine, pêche et vol ; serveur de classe jusqu'à 30 élèves ; commandes de l'enseignante ; lien avec Educool.",
       "V4 : banc multijoueur de 21 scénarios, profil « vieil iPad », lanceur avec mises à jour et réparation, site privé de la classe.",
       "V2 : prototype local à architecture multijoueur, validé sur un appareil avec trois rôles, quêtes, maisons, mini-jeux et pont Educool/Firebase.",
-      "V3 : monde 3D, économie fictive, marchands et maisons présents dans les versions précédentes ; intégration actuelle encore en validation.",
+      "V3 : monde 3D, économie fictive, marchands et maisons présents dans les versions précédentes ; chantier arrêté avant validation complète.",
       "Interface Educool : authentification, rôles, règles Firestore, Cloud Functions et suivi scolaire.",
       "Harnais de tests, preuves responsive, manifestes de candidate et scripts de démarrage/arrêt locaux."
     ],
@@ -1331,7 +1362,7 @@ export const projects: Project[] = [
     videoWidth: 360,
     videoHeight: 640,
     slug: "battle-engine",
-    stateNote: "C'est mon laboratoire personnel. Des épisodes sortent sur YouTube et je ne cite aucun chiffre d'audience. Le montage du roster et le teaser montrés ici datent du printemps 2026.",
+    stateNote: "C'est mon laboratoire personnel. En novembre 2026, j'ai refait le montage, les décors et les personnages. Les vidéos sortent sur YouTube, la dernière date du 21 novembre 2026. Je ne cite aucun chiffre d'audience. Le montage du roster et le teaser montrés ici datent du printemps 2026.",
     roleSummary: "J'ai automatisé le rendu, le montage et la publication des vidéos.",
     cardLine: "Produire des vidéos de combats de bout en bout, du rendu du jeu à la publication sur YouTube.",
     title: "Battle Engine - pipeline vidéo automatisé",
@@ -1339,17 +1370,17 @@ export const projects: Project[] = [
     type: "Pipeline vidéo / automation",
     period: "2026",
     role: "Pipeline Python, Godot, rendu, FFmpeg, publication",
-    status: "Lab actif, combats publiés sur YouTube",
+    status: "Laboratoire personnel, combats publiés sur YouTube, le dernier le 21 novembre 2026",
     evidenceLevel: "private",
     tier: 2,
     image: "/assets/cards/battle-engine-duotone-20261113-art.webp",
     fullColorMedia: true,
-    video: "/assets/video/battle-bl05-20260923.mp4",
+    video: "/assets/video/battle-saitama-escanor-20261118.mp4",
     repoStatus: "Dépôt privé",
     liveLabel: "Lab",
     noindex: true,
     evidenceNote:
-      "Nouveau rendu BL05 du 23 septembre 2026 : Gojo contre Sukuna, extrait local de 18 secondes. La publication YouTube du même épisode est liée plus bas. Les autres extraits sont des archives datées. Vidéos muettes à démarrage automatique, sauf préférence de réduction des animations.",
+      "Extrait du 18 novembre 2026 : Saitama contre Escanor, 16 secondes. La vidéo complète est liée plus bas. L'extrait Gojo contre Sukuna date du 23 septembre 2026. Les autres extraits sont des archives datées. Vidéos muettes à démarrage automatique, sauf préférence de réduction des animations.",
     architecture: [
       "Pipeline Python orchestrant : rendu Godot → FFmpeg → interpolation RIFE → publication via l'API YouTube."
     ],
@@ -1383,7 +1414,8 @@ export const projects: Project[] = [
     delivered: [
       "Pipeline Python de rendu et de publication reprenable.",
       "Combats rendus dans Godot et montés avec FFmpeg.",
-      "Montages courts, roster animé et teaser."
+      "Montages courts, roster animé et teaser.",
+      "En novembre 2026, un nouveau format : personnages dessinés, décors propres à chaque duel, montage calé sur la musique."
     ],
     results: [
       "Le pipeline nightly peut reprendre après une interruption au lieu de recommencer toute la chaîne.",
@@ -1397,6 +1429,13 @@ export const projects: Project[] = [
       "Le roster et le teaser sont des archives : leurs personnages et leurs chiffres décrivent la version de l'époque."
     ],
     gallery: [
+      {
+        "src": "/assets/video/battle-bl05-20260923.mp4",
+        "poster": "/assets/video/battle-bl05-20260923-poster.webp",
+        "caption": "Gojo contre Sukuna, extrait du 23 septembre 2026, avant la refonte du montage.",
+        "width": 360,
+        "height": 640
+      },
       {
         "src": "/assets/video/battle-saitama-20260908.mp4",
         "poster": "/assets/video/battle-saitama-20260908-poster.webp",
@@ -1434,6 +1473,11 @@ export const projects: Project[] = [
       {
         "label": "Chaîne YouTube",
         "href": "https://www.youtube.com/channel/UCBdIZLI1Z_EmaZgalR8GsHw",
+        "external": true
+      },
+      {
+        "label": "Saitama contre Escanor, publié le 18 novembre",
+        "href": "https://www.youtube.com/shorts/WVonp2U8ouE",
         "external": true
       },
       {

@@ -13,7 +13,7 @@
 
 ## À quoi ça sert
 
-J'ai construit la version personnelle de Job Radar pour réunir les offres, comprendre lesquelles examiner et suivre mes candidatures. Je garde le choix du dossier et le geste final d'envoi. Une édition Community partage le noyau avec des données fictives.
+J'ai construit la version personnelle de Job Radar pour réunir les offres, comprendre lesquelles examiner et suivre mes candidatures. Au-dessus d'un seuil, l'outil prépare le dossier et l'envoie par mail si ses contrôles passent. Sinon, c'est moi qui le dépose. Une édition Community partage le noyau avec des données fictives.
 
 ## Besoin
 
@@ -27,14 +27,14 @@ Les mêmes annonces reviennent sur plusieurs plateformes. Un titre intéressant 
 
 ## Intention
 
-### Classer les offres sans décider à ma place.
+### Classer les offres et me dire pourquoi.
 
-Je consulte une offre, les raisons de son classement et les informations qui manquent. Je décide ensuite de préparer un dossier. La collecte ne déclenche aucun envoi de candidature.
+Chaque note montre ses raisons et ce qui manque. Sous 60, rien ne part. À partir de 60, l'outil prépare un dossier. Il l'envoie par mail si ses contrôles passent, sinon il me le laisse.
 
 - Séparer pertinence, confiance dans les données et fraîcheur de l'offre.
 - Montrer les extraits qui justifient la note et le niveau réel du poste.
 - Faire remonter une courte file d'actions plutôt qu'un tableau infini.
-- Garder une validation humaine avant la préparation et l'envoi d'une candidature.
+- S'arrêter devant un captcha, un compte à créer ou un doute, et me passer la main.
 
 ## Architecture
 
@@ -52,6 +52,8 @@ Je consulte une offre, les raisons de son classement et les informations qui man
 - J'ai séparé la pertinence d'une offre de la fiabilité des informations. Chaque classement doit pouvoir être expliqué et vérifié.
 - Une erreur concrète : des candidatures envoyées hors de l'application manquaient au suivi. Le rapprochement du 12 septembre a réintégré six candidatures à partir des justificatifs, en conservant leur origine externe sans inventer une validation dans l'outil.
 - Depuis septembre 2026, des contrôles locaux du CV et des preuves manquantes dans la fiche offre et les documents, sans modifier le score ni déclencher un envoi.
+- Depuis novembre 2026, un passage chaque matin : lire les réponses dans la boîte mail, collecter, noter, préparer les dossiers, envoyer ceux qui passent les contrôles, puis écrire un rapport.
+- Un verrou par poste, posé avant chaque envoi, pour ne jamais candidater deux fois à la même offre.
 - Une infrastructure privée Vercel, Cloud Run, Turso et Google Drive avec tâches planifiées.
 - Une édition Community MIT, installable localement avec corpus fictif et preuve de release.
 
@@ -63,7 +65,7 @@ Un besoin personnel transformé en outil de travail, avec un classement explicab
 - Choisir ce qui peut être automatisé et ce qui doit rester une décision humaine.
 - Partager une édition open source sans exposer les CV ni les candidatures.
 
-Sources personnelles relues le 23 septembre 2026 : classement et contrôle de fraîcheur des offres renforcés localement, sans assimiler ces travaux au code cloud déployé. La preuve de déploiement du 25 août et les captures fictives du 8 septembre restent datées. Community v0.1.0-beta.1 reste la version publique : 336 tests backend, 36 frontend et 37 E2E sans échec ; 8 E2E ignorés intentionnellement dans cette preuve historique.
+Règle d'envoi et rapport du matin relus le 30 décembre 2026. Le passage quotidien tourne sur mon Mac. La preuve de déploiement du 25 août et les captures fictives du 8 septembre restent datées. Community v0.1.0-beta.1 reste la version publique : 336 tests backend, 36 frontend et 37 E2E sans échec ; 8 E2E ignorés intentionnellement dans cette preuve historique.
 
 ### Versions
 
@@ -117,7 +119,7 @@ Cette édition partage le noyau du Radar sans profil, CV, candidatures ni donné
 
 ## Limites
 
-- Aucun envoi autonome : la préparation et l'envoi final restent sous validation humaine.
+- L'envoi automatique se limite au mail, à partir de 60. Un formulaire avec captcha ou compte à créer reste à déposer à la main.
 - Application Assist est testé localement mais n'est pas activé en production.
 - LinkedIn, Indeed et Welcome to the Jungle restent des imports manuels ; Job Radar ne les scrape pas automatiquement.
 - La version personnelle et sa base ne sont pas publiques ; les captures du portfolio utilisent uniquement des données fictives.

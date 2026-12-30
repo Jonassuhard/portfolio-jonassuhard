@@ -12,7 +12,7 @@ export const projectVoice: Record<string, ProjectVoice> = {
   "job-radar": {
     narrative: [
       "En cherchant un poste, je retombais sur les mêmes annonces d'un site à l'autre. Un titre me plaisait, et trois lignes plus bas il fallait huit ans d'expérience. J'ai fini par construire mon propre outil.",
-      "Job Radar réunit les offres, retire les doublons et me dit pourquoi une annonce remonte. Chaque note renvoie à une règle et à un extrait de l'annonce, donc je peux la contester. L'outil prépare le dossier, et c'est moi qui envoie.",
+      "Job Radar réunit les offres, retire les doublons et me dit pourquoi une annonce remonte. Chaque note renvoie à une règle et à un extrait de l'annonce, donc je peux la contester. Au début, j'envoyais tout moi-même. Depuis novembre, l'outil envoie seul le mail quand la note atteint 60 et que ses contrôles passent. S'il tombe sur un captcha ou un compte à créer, il s'arrête et me laisse le dossier.",
       "Le 12 septembre, je me suis rendu compte que six candidatures parties hors de l'application manquaient au suivi. Je les ai réintégrées à la main, avec leurs justificatifs. La version dont je me sers reste privée parce qu'elle contient mon CV et mes démarches. Celle qui est sur GitHub tourne avec 42 offres fictives."
     ],
     flowTitle: "D'une annonce à une candidature suivie",
@@ -20,7 +20,7 @@ export const projectVoice: Record<string, ProjectVoice> = {
       { label: "Collecte", text: "Je ne lis que les sources qui l'autorisent, et les doublons sautent." },
       { label: "Classement", text: "Une note, la règle qui la donne, l'extrait de l'annonce." },
       { label: "Lecture", text: "Je regarde l'offre et ce qui manque à mon profil." },
-      { label: "Dossier", text: "L'outil prépare, je relis et j'envoie moi-même." },
+      { label: "Dossier", text: "Envoyé par mail si les contrôles passent, sinon déposé par moi." },
       { label: "Suivi", text: "Toutes mes démarches au même endroit." }
     ]
   },
@@ -41,7 +41,7 @@ export const projectVoice: Record<string, ProjectVoice> = {
     narrative: [
       "Dans cette classe, les acquis se suivent avec des ceintures de compétences, un peu comme au judo. L'enseignante notait les ceintures d'un côté, puis recopiait tout dans les livrets de l'autre.",
       "Educool V2 lui évite la seconde saisie. Elle retrouve un élève, note ses ceintures, écrit son appréciation, et le livret se prépare avec. J'ai replié les formulaires secondaires pour que la liste de la classe reste sous les yeux, parce que sur une tablette on perd vite le fil.",
-      "L'outil lui est réservé et il est encore en chantier. Tout ce que je montre ici utilise des élèves inventés."
+      "En décembre 2026, j'ai refait les livrets pour qu'ils tiennent sur quatre pages A4, identiques à l'écran et à l'impression. J'ai aussi ajouté les fiches d'éveil et les dictées, avec leurs corrigés. L'outil lui est réservé. Tout ce que je montre ici utilise des élèves inventés."
     ],
     flowTitle: "De la saisie au livret",
     flow: [
@@ -55,7 +55,7 @@ export const projectVoice: Record<string, ProjectVoice> = {
     narrative: [
       "La banque existait déjà dans la classe, sur papier. Je lui ai donné des lieux, des personnages et des conséquences qui se voient.",
       "Cool Bank est devenu une île en 3D. Les élèves y gagnent des cools avec des quêtes, les déposent à la banque, achètent un terrain et regardent leur maison grandir, de la tente au manoir. Jusqu'à 30 élèves jouent dans la même partie, et l'enseignante peut geler le monde, rappeler tout le monde ou couper le chat.",
-      "J'ai refait le jeu plusieurs fois. D'abord dans le navigateur, ensuite dans Godot pour la V4, parce qu'un vrai jeu installé tient mieux sur les vieux ordinateurs de l'école. La V5 est en cours depuis fin novembre 2026, avec une île et un château entièrement refaits."
+      "J'ai refait le jeu plusieurs fois. D'abord dans le navigateur, ensuite dans Godot pour la V4, parce qu'un vrai jeu installé tient mieux sur les vieux ordinateurs de l'école. La V5, commencée fin novembre 2026, ajoute neuf îles autour du bourg, de Noirmoutier à Moorea, et dix châteaux où l'on révise. Elle tourne sur mon Mac et n'est pas encore à l'école."
     ]
   },
   capselys: {

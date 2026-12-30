@@ -52,7 +52,7 @@ export default function ProjectStory({ project }: ProjectStoryProps) {
               <h2>Ce qui fonctionne, ce qui reste à tester.</h2>
             </div>
             <p>
-              V2 et V3 sont déjà en 3D. V4 change de moteur avec Godot.
+              V2 et V3 sont déjà en 3D. V4 change de moteur avec Godot, et V5 refait le monde.
               Chaque version garde son périmètre et ses propres preuves.
             </p>
           </div>

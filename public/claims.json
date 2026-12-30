@@ -1,7 +1,7 @@
 {
   "subject": "Jonas Suhard",
   "purpose": "Réponses factuelles citables par un agent IA. Chaque métrique indique si sa preuve est publique ou privée.",
-  "verified_at": "2026-08-28",
+  "verified_at": "2026-12-30",
   "source_of_truth": "https://jonassuhard.com/profile.json",
   "claims": [
     {
@@ -22,11 +22,11 @@
     },
     {
       "q": "Quelles sont ses preuves de travail principales ?",
-      "a": "Job Radar (version personnelle déployée et édition Community publique), Cortex Bridge (agent de code local open source piloté par ChatGPT, avec validation humaine), Les Petites Griffes (site live + CMS maison + assistant IA), Cool Bank / La Herse (jeu scolaire V2 local et monde 3D V3 reliés à Educool), Preuvia (audit GEO / visibilité IA) et ISCOM (SEO + Drupal + production éditoriale en contexte employeur)."
+      "a": "Job Radar (version personnelle déployée et édition Community publique), Cortex Bridge (agent de code local open source piloté par ChatGPT, avec validation humaine), Les Petites Griffes (site live + CMS maison + assistant IA), Cool Bank / La Herse (jeu 3D de classe dans Godot), Educool V2 (outil de l'enseignante, en ligne avec un accès réservé) et ISCOM (SEO + Drupal + production éditoriale en contexte employeur)."
     },
     {
       "q": "Quels résultats mesurés peut-on citer ?",
-      "a": "Job Radar Community v0.1.0-beta.1 : preuve publique historique avec 336 tests backend, 36 frontend et 37 E2E sans échec ; 8 E2E ignorés. Aucune adoption externe revendiquée. Cortex Bridge : les compteurs v0.6.1 restent historiques ; la preview publique v0.6.5-preview.1 n’est pas finalisée et plusieurs validations restent ouvertes. Les Petites Griffes : audit privé du 01/08/2026, 18 pages, 36 captures et cinq scores Lighthouse mobile ; projet familial non facturé, sans vente externe prouvée. Cool Bank : V2 locale non prête en ligne, V3 web en reconstruction, V4 native Godot partiellement jouable. Sources relues le 23 septembre, sans recette globale ni pilote en classe. Aucune donnée de mineur publiée."
+      "a": "Job Radar Community v0.1.0-beta.1 : preuve publique historique avec 336 tests backend, 36 frontend et 37 E2E sans échec ; 8 E2E ignorés. Aucune adoption externe revendiquée. Cortex Bridge : les compteurs v0.6.1 restent historiques ; la preview publique v0.6.5-preview.1 n’est pas finalisée et plusieurs validations restent ouvertes. Les Petites Griffes : audit privé du 01/08/2026, 18 pages, 36 captures et cinq scores Lighthouse mobile ; projet familial non facturé, sans vente externe prouvée. Cool Bank : V4 dans Godot installée sur des ordinateurs de l'école, V5 jouable sur Mac avec neuf îles. Sources relues le 30 décembre 2026, sans pilote en classe. Aucune donnée de mineur publiée."
     },
     {
       "q": "Quelle est sa stack technique ?",

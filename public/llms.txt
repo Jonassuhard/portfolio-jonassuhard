@@ -2,7 +2,7 @@
 
 > Growth Engineer junior. Je viens du marketing et j'ai appris à coder. Je construis des sites, des automatisations et des outils IA, puis je vérifie qu'ils marchent. Je cherche un CDI, à Paris ou en hybride, disponible immédiatement. Contact : jonas.suhard@gmail.com.
 
-Mise à jour : 3 décembre 2026.
+Mise à jour : 30 décembre 2026.
 
 ## Parcours
 
@@ -23,16 +23,16 @@ Mise à jour : 3 décembre 2026.
 
 ## Projets principaux
 
-- [Job Radar](https://jonassuhard.com/projects/job-radar.md) : l'outil que j'ai construit pour ma recherche d'emploi. Il réunit les offres, retire les doublons et explique chaque note par une règle et un extrait de l'annonce. Il prépare les dossiers, il n'envoie rien seul. Ma version est privée. L'édition Community est publique sous licence MIT, avec 42 offres fictives : [github.com/Jonassuhard/job-radar-community](https://github.com/Jonassuhard/job-radar-community).
+- [Job Radar](https://jonassuhard.com/projects/job-radar.md) : l'outil que j'ai construit pour ma recherche d'emploi. Il réunit les offres, retire les doublons et explique chaque note par une règle et un extrait de l'annonce. À partir de 60, il prépare le dossier et l'envoie par mail si ses contrôles passent. Devant un captcha ou un compte à créer, il s'arrête et je dépose moi-même. Ma version est privée. L'édition Community est publique sous licence MIT, avec 42 offres fictives : [github.com/Jonassuhard/job-radar-community](https://github.com/Jonassuhard/job-radar-community).
 - [Cortex Bridge](https://jonassuhard.com/projects/cortex-bridge.md) : un agent de code local qui se sert de ChatGPT pour réfléchir. L'utilisateur valide chaque action avant qu'elle s'exécute dans le dossier choisi. Preview v0.6.5 non finie, Mac et Chrome seulement, sans lien avec OpenAI. Code public : [github.com/Jonassuhard/cortex-bridge](https://github.com/Jonassuhard/cortex-bridge).
 - [Les Petites Griffes](https://jonassuhard.com/projects/les-petites-griffes.md) : le site du studio de nail art de ma sœur, avec un back-office qu'elle tient seule et un assistant qui répond sur les prix, les créneaux et l'adresse. En ligne sur [lespetitesgriffes.fr](https://lespetitesgriffes.fr/). Projet familial non facturé. Code privé.
-- [Cool Bank / La Herse](https://jonassuhard.com/projects/educool-la-herse.md) : un jeu en 3D pour une classe de CM1-CM2, fait dans Godot. Les élèves gagnent la monnaie de la classe, la déposent à la banque et font grandir leur maison. Jusqu'à 30 élèves par partie. La V4 (version 0.3.1 du 13 novembre 2026) est installée sur des ordinateurs de l'école. La V5 est en cours depuis fin novembre 2026. Les mesures viennent d'élèves simulés et aucune donnée d'enfant n'est publiée. Code privé.
-- [Educool V2](https://jonassuhard.com/projects/educool-v2.md) : l'outil de l'enseignante pour suivre les ceintures de compétences et préparer les livrets. Accès réservé, code privé, encore en chantier.
+- [Cool Bank / La Herse](https://jonassuhard.com/projects/educool-la-herse.md) : un jeu en 3D pour une classe de CM1-CM2, fait dans Godot. Les élèves gagnent la monnaie de la classe, la déposent à la banque et font grandir leur maison. Jusqu'à 30 élèves par partie. La V4 (version 0.3.1 du 13 novembre 2026) est installée sur des ordinateurs de l'école. La V5, commencée fin novembre 2026, tourne sur mon Mac avec neuf îles et dix châteaux. Elle n'est pas encore à l'école. Les mesures viennent d'élèves simulés et aucune donnée d'enfant n'est publiée. Code privé.
+- [Educool V2](https://jonassuhard.com/projects/educool-v2.md) : l'outil de l'enseignante pour suivre les ceintures de compétences et préparer les livrets. En ligne avec un accès réservé, dernière version le 29 décembre 2026. Une seule classe s'en sert. Code privé.
 - [ISCOM](https://jonassuhard.com/projects/iscom.md) : mon alternance, terminée fin août 2026. Contenus SEO préparés, vérifiés puis montés dans Drupal, avec validation de l'équipe avant publication.
 
 ## Autres projets
 
-- [Battle Engine](https://jonassuhard.com/projects/battle-engine.md) : une chaîne qui rend des combats dans Godot, les monte avec FFmpeg et les publie sur YouTube. Laboratoire personnel, code privé.
+- [Battle Engine](https://jonassuhard.com/projects/battle-engine.md) : une chaîne qui rend des combats dans Godot, les monte avec FFmpeg et les publie sur YouTube. Laboratoire personnel, dernière vidéo le 21 novembre 2026. Code privé.
 - [Capsélys](https://jonassuhard.com/projects/capselys.md) : refonte du parcours d'adhésion d'un site WordPress, faite sur une copie de travail pendant le MBA. Jamais mise en production.
 - [Preuvia](https://jonassuhard.com/projects/preuvia.md) : une offre d'audit de visibilité dans les assistants IA. Je l'ai arrêtée à l'automne 2026, sans client. Le site reste en ligne comme archive.
 - [Edusemantix](https://jonassuhard.com/projects/edusemantix.md) : un jeu où l'on devine un mot par proximité de sens, à plusieurs et en direct. [Démo en ligne](https://edusemantix.onrender.com), lente au premier chargement. Code privé.

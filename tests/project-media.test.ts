@@ -4,11 +4,11 @@ import { readFileSync, existsSync, statSync } from "node:fs";
 import { projects } from "../lib/projects";
 import { knowledgePages } from "../lib/knowledge";
 
-test("Battle Engine expose cinq vidéos locales avec poster et démarrage progressif", () => {
+test("Battle Engine expose six vidéos locales avec poster et démarrage progressif", () => {
   const project = projects.find(p => p.slug === "battle-engine")!;
   const sources = [project.video!, ...project.gallery!.map(shot => shot.src)];
-  assert.equal(sources.length, 5);
-  assert.equal(new Set(sources).size, 5);
+  assert.equal(sources.length, 6);
+  assert.equal(new Set(sources).size, 6);
   for (const src of sources) {
     const path = new URL(`../public${src}`, import.meta.url);
     assert.ok(statSync(path).size < 4_000_000, `${src} dépasse 4 Mo`);
@@ -31,7 +31,7 @@ test("le Markdown lie les vidéos à leurs posters sans les déclarer comme imag
   const md = readFileSync(new URL("../public/projects/battle-engine.md", import.meta.url), "utf8");
   assert.doesNotMatch(md, /!\[[^\]]*\]\([^)]*\.mp4\)/);
   assert.match(md, /Voir la vidéo de présentation/);
-  assert.equal((md.match(/-poster\.webp/g) ?? []).length, 4);
+  assert.equal((md.match(/-poster\.webp/g) ?? []).length, 5);
 });
 
 test("Les Petites Griffes conserve ses captures et sa vidéo", () => {

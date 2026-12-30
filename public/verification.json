@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-08-28",
+  "reviewed_at": "2026-12-30",
   "methodology": {
     "publicly-verified": "Une source publique directe permet de contrôler l'affirmation.",
     "private-evidence": "La preuve est annoncée comme montrable en entretien, mais n'est pas publiée.",
@@ -123,11 +123,11 @@
     },
     {
       "id": "cool-bank-la-herse-versions",
-      "claim": "Cool Bank / La Herse distingue une V2 3D locale, une reconstruction web V3 et une migration Godot V4 partiellement jouable. Aucun pilote en classe n'est validé.",
+      "claim": "Cool Bank / La Herse distingue une V2 3D locale, une reconstruction web V3, une V4 dans Godot installée sur des ordinateurs de l'école et une V5 jouable sur Mac. Aucun pilote en classe n'est validé.",
       "scope": "Projet",
       "status": "private-evidence",
-      "checkedAt": "2026-09-23",
-      "note": "Sources et journaux privés relus le 23 septembre. Les essais V2/V3 d'août restent historiques. V4 : restauration d'une candidate Mac et captures natives du 21 septembre, sans recette complète ni validation sur appareils scolaires. Aucun test humain ou résultat pédagogique déduit des images."
+      "checkedAt": "2026-12-30",
+      "note": "Journaux privés relus le 30 décembre 2026. V4 : version 0.3.1 du 13 novembre. V5 : neuf îles contrôlées dans le jeu sur Mac, vitesse non mesurée sur un ordinateur de l'école. Aucun résultat pédagogique déduit des images."
     },
     {
       "id": "rag-board-historical-prototypes",

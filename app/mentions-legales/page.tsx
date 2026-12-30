@@ -15,18 +15,17 @@ export default function MentionsLegalesPage() {
       <section>
         <p className="eyebrow">Informations légales</p>
         <AnimatedTitle>Mentions légales.</AnimatedTitle>
-        <p className="updated">Dernière mise à jour : 29 juin 2026</p>
+        <p className="updated">Dernière mise à jour : 30 décembre 2026</p>
       </section>
 
       <div className="legal">
         <section>
           <h2>Éditeur du site</h2>
           <p>
-            Ce site est édité par Jonas Suhard, entrepreneur individuel sous l'enseigne
-            JONAS SUHARD DIGITAL (micro-entreprise).
+            Ce site est édité par Jonas Suhard, à titre personnel. Sa micro-entreprise
+            JONAS SUHARD DIGITAL a cessé son activité le 30 novembre 2026.
           </p>
           <p>
-            SIRET : 102 763 364 00019 · Paris, France ·
             Contact : <a href={`mailto:${site.email}`}>{site.email}</a>
           </p>
         </section>

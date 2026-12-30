@@ -1,5 +1,5 @@
-export const contentReviewDate = "2026-08-28";
-export const contentReviewDateLabel = "28 août 2026";
+export const contentReviewDate = "2026-12-30";
+export const contentReviewDateLabel = "30 décembre 2026";
 
 export type ClaimStatus =
   | "publicly-verified"
@@ -54,7 +54,7 @@ export const verificationItems: VerificationItem[] = [
     claim: "Le titre RNCP41809 « Manager de la stratégie marketing digital » est un niveau 7 actif.",
     scope: "Formation",
     status: "publicly-verified",
-    checkedAt: contentReviewDate,
+    checkedAt: "2026-08-28",
     sourceLabel: "France Compétences — RNCP41809",
     sourceHref: "https://www.francecompetences.fr/recherche/rncp/41809/",
     note: "La fiche décrit le titre national, pas son attribution à Jonas. Le MBA est indiqué obtenu sur la base de sa déclaration ; aucune attribution distincte du RNCP n'est déduite."
@@ -64,7 +64,7 @@ export const verificationItems: VerificationItem[] = [
     claim: "Le titre RNCP34340 « Chef de projet e-business » correspond à un niveau 6 historique.",
     scope: "Formation",
     status: "private-evidence",
-    checkedAt: contentReviewDate,
+    checkedAt: "2026-08-28",
     sourceLabel: "France Compétences — RNCP34340",
     sourceHref: "https://www.francecompetences.fr/recherche/RNCP/34340/",
     note: "La fiche publique vérifie le titre ; l'obtention personnelle doit être confirmée par le diplôme."
@@ -74,7 +74,7 @@ export const verificationItems: VerificationItem[] = [
     claim: "L'article associé à l'étude de cas ISCOM est accessible publiquement sur iscom.fr.",
     scope: "Expérience",
     status: "publicly-verified",
-    checkedAt: contentReviewDate,
+    checkedAt: "2026-08-28",
     sourceLabel: "Article ISCOM",
     sourceHref: "https://www.iscom.fr/actualites/lia-change-de-role-les-communicants-aussi",
     note: "Le lien public prouve la publication, pas l'ensemble des tâches internes décrites."
@@ -84,7 +84,7 @@ export const verificationItems: VerificationItem[] = [
     claim: "L'offre Preuvia et sa méthode d'audit GEO sont présentées sur un site public.",
     scope: "Projet",
     status: "publicly-verified",
-    checkedAt: contentReviewDate,
+    checkedAt: "2026-08-28",
     sourceLabel: "Preuvia",
     sourceHref: "https://preuvia.vercel.app/",
     note: "Aucun volume de clients ni résultat commercial n'est revendiqué dans le portfolio."
@@ -152,23 +152,23 @@ export const verificationItems: VerificationItem[] = [
     claim: "L'audit live du 2026-08-01 couvre 18 pages publiques contrôlées à 390 px et 1440 px, 36 captures pleine page, 30 images uniques chargées sur le live et cinq scores de performance Lighthouse mobile : Accueil 91, Galerie 87, Compose 97, Méthode 97, Le studio 66.",
     scope: "Projet",
     status: "private-evidence",
-    checkedAt: contentReviewDate,
+    checkedAt: "2026-08-28",
     note: "Projet familial non facturé ; aucune vente à un client externe n'est prouvée ; mesures datées du 2026-08-01, non continues."
   },
   {
     id: "cool-bank-la-herse-versions",
-    claim: "Cool Bank / La Herse distingue une V2 3D locale, une reconstruction web V3 et une migration Godot V4 partiellement jouable. Aucun pilote en classe n'est validé.",
+    claim: "Cool Bank / La Herse distingue une V2 3D locale, une reconstruction web V3, une V4 dans Godot installée sur des ordinateurs de l'école et une V5 jouable sur Mac. Aucun pilote en classe n'est validé.",
     scope: "Projet",
     status: "private-evidence",
-    checkedAt: "2026-09-23",
-    note: "Sources et journaux privés relus le 23 septembre. Les essais V2/V3 d'août restent historiques. V4 : restauration d'une candidate Mac et captures natives du 21 septembre, sans recette complète ni validation sur appareils scolaires. Aucun test humain ou résultat pédagogique déduit des images."
+    checkedAt: "2026-12-30",
+    note: "Journaux privés relus le 30 décembre 2026. V4 : version 0.3.1 du 13 novembre. V5 : neuf îles contrôlées dans le jeu sur Mac, vitesse non mesurée sur un ordinateur de l'école. Aucun résultat pédagogique déduit des images."
   },
   {
     id: "rag-board-historical-prototypes",
     claim: "RAG Starter Kit et Board IA PME ont existé comme prototypes privés audités en juin 2026, mais leurs sources d'origine ne sont plus présentes sur les volumes montés.",
     scope: "Projets",
     status: "private-evidence",
-    checkedAt: contentReviewDate,
+    checkedAt: "2026-08-28",
     note: "Les audits privés du 29/06/2026 documentent l'historique Git et la structure des deux prototypes. Au 28/08/2026, leurs octets sont absents du Mac, des volumes montés et des dépôts GitHub accessibles ; aucune exécution actuelle n'est revendiquée."
   },
   {
@@ -176,7 +176,7 @@ export const verificationItems: VerificationItem[] = [
     claim: "Les métriques Instagram, emailing, bêta-testeurs et la publication Google Play de HoopSphere ne sont plus citées.",
     scope: "Projet",
     status: "removed-pending-proof",
-    checkedAt: contentReviewDate,
+    checkedAt: "2026-08-28",
     note: "Ces chiffres ont été retirés des contenus citables jusqu'à fourniture d'exports et d'un lien public."
   },
   {
@@ -184,7 +184,7 @@ export const verificationItems: VerificationItem[] = [
     claim: "Parcours de formation Anthropic Academy autour de Claude et du développement d'applications.",
     scope: "Formation",
     status: "self-declared",
-    checkedAt: contentReviewDate,
+    checkedAt: "2026-08-28",
     sourceLabel: "Anthropic Academy",
     sourceHref: "https://www.anthropic.com/learn/build-with-claude",
     note: "Le portfolio parle de formation en cours, pas de certification obtenue."

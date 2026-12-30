@@ -25,11 +25,11 @@ test("les preuves conservent sources, dates et limites dans des details natifs",
 
 test("Cool Bank distingue la lecture recente des essais historiques", () => {
   const item = verificationItems.find((item) => item.id === "cool-bank-la-herse-versions");
-  assert.equal(item?.checkedAt, "2026-09-23");
-  assert.match(item?.note ?? "", /sans recette complète/);
+  assert.equal(item?.checkedAt, "2026-12-30");
+  assert.match(item?.note ?? "", /vitesse non mesurée sur un ordinateur de l'école/);
   const v3 = projects.find((project) => project.slug === "educool-la-herse")?.versions?.[1];
-  assert.match(v3?.publicStatus ?? "", /validation technique/);
+  assert.match(v3?.publicStatus ?? "", /Archive/);
   assert.match(v3?.status ?? "", /objectif, pas un statut actuel/);
   const profile = JSON.parse(read("public/profile.json"));
-  assert.equal(profile.citable_facts.cool_bank_la_herse_versions.checked_at, "2026-09-23");
+  assert.equal(profile.citable_facts.cool_bank_la_herse_versions.checked_at, "2026-12-30");
 });

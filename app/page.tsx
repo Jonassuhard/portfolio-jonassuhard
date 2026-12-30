@@ -86,7 +86,8 @@ export default function HomePage() {
           <p>
             Je fais aussi des outils qui trient ou préparent un travail
             répétitif, en laissant la décision à un humain quand elle compte.
-            Job Radar classe mes offres d'emploi, et c'est moi qui envoie. Côté
+            Job Radar trie mes offres d'emploi chaque matin et me laisse les cas
+            où il a un doute. Côté
             SEO, j'ai fait deux alternances, dont la dernière sur le site Drupal
             d'une école.
           </p>
