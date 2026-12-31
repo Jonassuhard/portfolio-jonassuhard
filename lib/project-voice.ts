@@ -41,7 +41,8 @@ export const projectVoice: Record<string, ProjectVoice> = {
     narrative: [
       "Dans cette classe, les acquis se suivent avec des ceintures de compétences, un peu comme au judo. L'enseignante notait les ceintures d'un côté, puis recopiait tout dans les livrets de l'autre.",
       "Educool V2 lui évite la seconde saisie. Elle retrouve un élève, note ses ceintures, écrit son appréciation, et le livret se prépare avec. J'ai replié les formulaires secondaires pour que la liste de la classe reste sous les yeux, parce que sur une tablette on perd vite le fil.",
-      "En décembre 2026, j'ai refait les livrets pour qu'ils tiennent sur quatre pages A4, identiques à l'écran et à l'impression. J'ai aussi ajouté les fiches d'éveil et les dictées, avec leurs corrigés. L'outil lui est réservé. Tout ce que je montre ici utilise des élèves inventés."
+      "En décembre 2026, j'ai refait les livrets pour qu'ils tiennent sur quatre pages A4, identiques à l'écran et à l'impression. J'ai aussi ajouté les fiches d'éveil et les dictées, avec leurs corrigés. L'outil lui est réservé. Tout ce que je montre ici utilise des élèves inventés.",
+      "Je prépare aussi une version pour les autres classes. Un enseignant pourra s'en servir seul, sans moi. Elle marche sur mon ordinateur et n'est pas encore en ligne. Je n'en montre pas plus pour l'instant."
     ],
     flowTitle: "De la saisie au livret",
     flow: [

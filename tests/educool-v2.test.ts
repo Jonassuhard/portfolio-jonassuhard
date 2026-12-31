@@ -16,3 +16,11 @@ test("Educool V2 has its own teacher case study, separate from Cool Bank", () =>
     assert.match(readFileSync(new URL(`../public/${file}`, import.meta.url), "utf8"), /educool-v2/);
   }
 });
+
+test("la version pour les autres classes reste décrite sans nom ni détail", () => {
+  for (const file of ["llms.txt", "projects/educool-v2.md"]) {
+    const text = readFileSync(new URL(`../public/${file}`, import.meta.url), "utf8");
+    assert.match(text, /autres classes/);
+    assert.doesNotMatch(text, /mes ceintures|clairière|sentier|widget|consigne/i);
+  }
+});

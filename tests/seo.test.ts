@@ -107,9 +107,11 @@ test("le sitemap reflète la date de la dernière modification de chaque page", 
     assert.ok(entry, `URL absente du sitemap : ${path}`);
     return new Date(entry.lastModified ?? 0).toISOString().slice(0, 10);
   };
-  for (const path of ["/", "/projets", "/projets/job-radar", "/projets/educool-la-herse", "/projets/educool-v2", "/preuves", "/llms.txt"]) {
+  for (const path of ["/", "/projets", "/projets/job-radar", "/projets/educool-la-herse", "/preuves"]) {
     assert.equal(dateOf(path), "2026-12-30", path);
   }
+  assert.equal(dateOf("/projets/educool-v2"), "2026-12-31");
+  assert.equal(dateOf("/llms.txt"), "2026-12-31");
   assert.equal(dateOf("/recruteurs"), "2026-12-30");
   assert.equal(dateOf("/competences"), "2026-08-28");
   assert.equal(dateOf("/projets/iscom"), "2026-12-03");

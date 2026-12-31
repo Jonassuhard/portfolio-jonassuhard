@@ -14,9 +14,9 @@ const routeLastModified = new Map<string, string>([
   ["/projets", "2026-12-30"],
   ["/projets/job-radar", "2026-12-30"],
   ["/projets/educool-la-herse", "2026-12-30"],
-  ["/projets/educool-v2", "2026-12-30"],
+  ["/projets/educool-v2", "2026-12-31"],
   ["/preuves", "2026-12-30"],
-  ["/llms.txt", "2026-12-30"]
+  ["/llms.txt", "2026-12-31"]
 ]);
 
 export default function sitemap(): MetadataRoute.Sitemap {

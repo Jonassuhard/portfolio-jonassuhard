@@ -64,6 +64,8 @@ Journal de mise en ligne relu le 30 décembre 2026. Captures du même jour, pris
 
 ![La liste de la classe sur un téléphone. Capture du 30 décembre 2026, élèves inventés.](/assets/proof/educool-v2/mobile-20261230.webp)
 
+![Un décor de la version pour les autres classes. Image faite avec une IA. Je garde les écrans pour la sortie.](/assets/proof/educool-v2/autres-classes-decor-20261231.webp)
+
 
 ## Résultats vérifiés
 
@@ -76,6 +78,7 @@ Journal de mise en ligne relu le 30 décembre 2026. Captures du même jour, pris
 - Une seule classe s'en sert. Les contenus des fiches doivent encore être relus par l'enseignante.
 - Aucun gain de temps ni bénéfice pédagogique chiffré n'est revendiqué.
 - Le lien avec Cool Bank V5 est prêt en copie locale, mais éteint.
+- La version pour les autres classes n'est pas publiée. Elle ne contient aucune donnée de la classe d'origine.
 
 ## Liens
 

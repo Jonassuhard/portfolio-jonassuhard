@@ -563,7 +563,7 @@ export const projects: Project[] = [
     ],
     delivered: ["Gestion des élèves et des matières, saisie des ceintures, appréciations et livrets.", "Filtres de classe et formulaire d'ajout repliable.", "Outils locaux de sauvegarde et assistant d'import avec prévisualisation et confirmation.", "Livret complet en quatre pages A4, avec le livret scolaire officiel (LSU). L'écran, le PDF et l'impression sont identiques.", "Appréciations refaites : une grille à cocher, plusieurs cases par ligne, puis le texte de l'enseignante.", "Fiches avec corrigés ajoutées fin décembre 2026 : 484 fiches d'éveil, 66 dictées et 66 entraînements."],
     results: ["Une interface de travail qui réunit le suivi des élèves et la préparation des livrets.", "Version mise en ligne le 29 décembre 2026, avec une sauvegarde de la base juste avant."],
-    limits: ["Les captures du 30 décembre 2026 viennent d'une copie locale remplie d'élèves inventés, jamais de la vraie classe.", "Une seule classe s'en sert. Les contenus des fiches doivent encore être relus par l'enseignante.", "Aucun gain de temps ni bénéfice pédagogique chiffré n'est revendiqué.", "Le lien avec Cool Bank V5 est prêt en copie locale, mais éteint."],
+    limits: ["Les captures du 30 décembre 2026 viennent d'une copie locale remplie d'élèves inventés, jamais de la vraie classe.", "Une seule classe s'en sert. Les contenus des fiches doivent encore être relus par l'enseignante.", "Aucun gain de temps ni bénéfice pédagogique chiffré n'est revendiqué.", "Le lien avec Cool Bank V5 est prêt en copie locale, mais éteint.", "La version pour les autres classes n'est pas publiée. Elle ne contient aucune donnée de la classe d'origine."],
     repoStatus: "Dépôt privé : application et données scolaires.",
     liveLabel: "Application à accès réservé",
     evidenceNote: "Journal de mise en ligne relu le 30 décembre 2026. Captures du même jour, prises sur une copie locale avec 24 élèves inventés.",
@@ -571,7 +571,8 @@ export const projects: Project[] = [
     gallery: [
       { src: "/assets/proof/educool-v2/livret-20261230.webp", caption: "Le livret d'un élève inventé. Les tableaux se remplissent à partir de la saisie, sans recopie. Capture du 30 décembre 2026.", width: 1258, height: 873 },
       { src: "/assets/proof/educool-v2/appreciations-20261230.webp", caption: "L'onglet des appréciations : la grille à cocher, puis le texte de l'enseignante. Capture du 30 décembre 2026, élève inventé.", width: 1258, height: 873 },
-      { src: "/assets/proof/educool-v2/mobile-20261230.webp", caption: "La liste de la classe sur un téléphone. Capture du 30 décembre 2026, élèves inventés.", width: 390, height: 844 }
+      { src: "/assets/proof/educool-v2/mobile-20261230.webp", caption: "La liste de la classe sur un téléphone. Capture du 30 décembre 2026, élèves inventés.", width: 390, height: 844 },
+      { src: "/assets/proof/educool-v2/autres-classes-decor-20261231.webp", caption: "Un décor de la version pour les autres classes. Image faite avec une IA. Je garde les écrans pour la sortie.", width: 1600, height: 686 }
     ],
     links: [
       { label: "Version Markdown", href: "/projects/educool-v2.md" },

@@ -2,7 +2,7 @@
 
 > Growth Engineer junior. Je viens du marketing et j'ai appris à coder. Je construis des sites, des automatisations et des outils IA, puis je vérifie qu'ils marchent. Je cherche un CDI, à Paris ou en hybride, disponible immédiatement. Contact : jonas.suhard@gmail.com.
 
-Mise à jour : 30 décembre 2026.
+Mise à jour : 31 décembre 2026.
 
 ## Parcours
 
@@ -27,7 +27,7 @@ Mise à jour : 30 décembre 2026.
 - [Cortex Bridge](https://jonassuhard.com/projects/cortex-bridge.md) : un agent de code local qui se sert de ChatGPT pour réfléchir. L'utilisateur valide chaque action avant qu'elle s'exécute dans le dossier choisi. Preview v0.6.5 non finie, Mac et Chrome seulement, sans lien avec OpenAI. Code public : [github.com/Jonassuhard/cortex-bridge](https://github.com/Jonassuhard/cortex-bridge).
 - [Les Petites Griffes](https://jonassuhard.com/projects/les-petites-griffes.md) : le site du studio de nail art de ma sœur, avec un back-office qu'elle tient seule et un assistant qui répond sur les prix, les créneaux et l'adresse. En ligne sur [lespetitesgriffes.fr](https://lespetitesgriffes.fr/). Projet familial non facturé. Code privé.
 - [Cool Bank / La Herse](https://jonassuhard.com/projects/educool-la-herse.md) : un jeu en 3D pour une classe de CM1-CM2, fait dans Godot. Les élèves gagnent la monnaie de la classe, la déposent à la banque et font grandir leur maison. Jusqu'à 30 élèves par partie. La V4 (version 0.3.1 du 13 novembre 2026) est installée sur des ordinateurs de l'école. La V5, commencée fin novembre 2026, tourne sur mon Mac avec neuf îles et dix châteaux. Elle n'est pas encore à l'école. Les mesures viennent d'élèves simulés et aucune donnée d'enfant n'est publiée. Code privé.
-- [Educool V2](https://jonassuhard.com/projects/educool-v2.md) : l'outil de l'enseignante pour suivre les ceintures de compétences et préparer les livrets. En ligne avec un accès réservé, dernière version le 29 décembre 2026. Une seule classe s'en sert. Code privé.
+- [Educool V2](https://jonassuhard.com/projects/educool-v2.md) : l'outil de l'enseignante pour suivre les ceintures de compétences et préparer les livrets. En ligne avec un accès réservé, dernière version le 29 décembre 2026. Une seule classe s'en sert. Une version pour les autres classes est en préparation, pas encore publiée. Code privé.
 - [ISCOM](https://jonassuhard.com/projects/iscom.md) : mon alternance, terminée fin août 2026. Contenus SEO préparés, vérifiés puis montés dans Drupal, avec validation de l'équipe avant publication.
 
 ## Autres projets
